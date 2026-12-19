@@ -57,6 +57,22 @@ footer{background:linear-gradient(110deg,#092b60 0%,#45317f 55%,#167b83 100%)}
 #classes .kicker{color:#963d18}
 .subjectsection .kicker{color:#963d18}
 
+
+/* Hero CTA buttons: stronger contrast and better visual anchoring */
+.hero .actions{margin-top:26px;align-items:center;gap:14px}
+.hero .actions .pill{background:#e66d47;color:#fff;border:1px solid #c9512c;box-shadow:0 9px 22px #b94f2d30}
+.hero .actions .pill:hover{background:#c9512c}
+.hero .actions .pill.outline{background:#fff8ef;color:#45317f;border:1.5px solid #7356b7;box-shadow:0 8px 20px #45317f12}
+.hero .actions .pill.outline:hover{background:#eee5ff}
+@media(max-width:560px){
+.hero-grid>div:first-child{display:contents}
+.hero-grid .tag{order:1;align-self:flex-start}
+.hero-grid h1{order:2;margin-top:16px}
+.hero-grid .strap{order:3}
+.hero-grid .hero-art{order:4;width:100%;min-height:250px;margin:0}
+.hero-grid .actions{order:5;justify-content:center;width:100%;margin:5px 0 0;gap:10px}
+.hero-grid .actions .pill{padding:13px 16px;font-size:13px}
+}
 </style></head><body>
 <header><div class="container nav"><a class="logo" href="#"><img src="logo.svg" alt="SS logo"><span class="logo-copy"><strong>SS International</strong><small>BOOKS · KNOWLEDGE · GROWTH</small></span></a><nav class="navlinks"><a href="#">Home</a><a href="#books">Our Books⌄</a><a href="#classes">By Class⌄</a><a href="#subjects">By Subject⌄</a><a href="#about">About Us</a><a href="#contact" class="pill">✉ Enquire Now →</a></nav></div></header>
 <main><div class="hero"><div class="container hero-grid"><div><div class="tag"><i>▣</i> Eduprint Book Catalogue</div><h1>EDUPRINT</h1><div class="strap">Learn <b>•</b> Practice <b>•</b> Excel</div><div class="actions"><a class="pill" href="#books">▤ Browse Books&nbsp; →</a><a class="pill outline" href="#search">⌕ Search Books</a></div></div><div class="hero-art"><div class="bookpile"><div class="book"><span>EDUPRINT<small>LEARN · PRACTICE · EXCEL</small></span></div><div class="book"><span>Eduprint<small>EDUCATIONAL BOOK SERIES</small></span></div><div class="book"><span>Eduprint<small>LEARNING & DISCOVERY</small></span></div><div class="book"><span>Eduprint<small>BOOKS FOR EVERY CLASS</small></span></div></div><div class="floating">A brighter future starts here<em>Books for every learning stage</em></div></div></div><div class="catalogue-note">Eduprint educational books <span>•</span> School catalogue &amp; enquiries by SS International</div></div>
