@@ -1,7 +1,9 @@
-# Eduprint catalogue website
+# SS Publication catalogue website
 
-Static responsive catalogue landing page. Eduprint is presented as a publication/catalogue name; enquiry and supply service operated by SS International (Shree Shyam International). No claim of Eduprint ownership or exclusive rights.
+Static responsive catalogue landing page for SS Publication. The page keeps the existing sample catalogue entries and search/filter interactions; replace sample entries with the verified book list and actual cover artwork before treating the catalogue as complete.
 
-Deploy this folder as a static site (Vercel root directory: publication-site, framework: Other, build command empty, output directory: .).
+Deploy this folder as a static site (Vercel root directory: `publication-site`, framework: Other, build command empty, output directory: `.`).
 
-Before launch, replace sample placeholders with verified book titles/covers, add real contact details, and set the canonical domain in the HTML.
+The visual redesign follows the Unslop skill by Damir Sokolovsky and is adapted under CC BY 4.0: https://github.com/heydamir/unslop
+
+Before launch, add verified contact details and set the canonical domain in the HTML.
