@@ -83,6 +83,20 @@ footer{background:linear-gradient(110deg,#092b60 0%,#45317f 55%,#167b83 100%)}
 .hero .actions{justify-content:flex-start;margin-top:22px}
 .hero .actions .pill.outline{font-size:17px;padding:18px 34px;min-width:210px;justify-content:center;border-radius:50px}
 @media(max-width:560px){.hero .actions{justify-content:flex-start;width:auto}.hero .actions .pill.outline{font-size:16px;padding:16px 30px;min-width:205px}}
+
+/* Make the hero book stack feel like real printed textbooks: perspective, spines, paper edges and cover details */
+.hero-art{perspective:1100px}
+.bookpile{transform:rotate(-7deg) rotateY(-12deg);filter:drop-shadow(0 30px 22px #092b6040);width:min(490px,100%)}
+.book{height:124px;border-radius:5px 13px 13px 5px;padding:22px 38px 22px 48px;overflow:hidden;box-shadow:inset 0 2px 1px #ffffff55,inset 0 -9px 0 #00000020,inset 15px 0 0 #ffffff18,0 8px 0 #00000018;transform:rotateX(2deg);text-shadow:0 2px 3px #00000025}
+.book:before{content:'';position:absolute;left:0;top:0;bottom:0;width:33px;background:linear-gradient(90deg,#00000030,#ffffff16 40%,#00000012);border-right:1px solid #ffffff30;z-index:2}
+.book:after{right:0;top:8px;bottom:8px;width:18%;background:repeating-linear-gradient(0deg,#fffdf7 0 2px,#d7dce3 2px 3px);box-shadow:inset 5px 0 7px #00000012;border-left:1px solid #ffffff70}
+.book span{font-size:27px;line-height:1.05;max-width:70%;text-shadow:0 2px 5px #0003}
+.book small{font-size:9px;letter-spacing:.16em;line-height:1.4}
+.book:nth-child(1){background:linear-gradient(115deg,#06417f 0%,#0c60bd 55%,#247fd0 100%);border-top:3px solid #7db9ed}
+.book:nth-child(2){background:linear-gradient(115deg,#9c4310 0%,#d66c18 55%,#f39b3e 100%);border-top:3px solid #ffc17e}
+.book:nth-child(3){background:linear-gradient(115deg,#075b45 0%,#138b69 55%,#35b18b 100%);border-top:3px solid #8ee0bf}
+.book:nth-child(4){background:linear-gradient(115deg,#352564 0%,#6046a2 55%,#9075cf 100%);border-top:3px solid #c2aaff}
+@media(max-width:560px){.bookpile{transform:rotate(-6deg) rotateY(-8deg)}.book{height:80px;padding:14px 25px 14px 35px}.book:before{width:24px}.book span{font-size:20px}.book small{font-size:7px}}
 </style></head><body>
 <header><div class="container nav"><a class="logo" href="#"><img src="logo.svg" alt="SS logo"><span class="logo-copy"><strong>SS International</strong><small>BOOKS · KNOWLEDGE · GROWTH</small></span></a><nav class="navlinks"><a href="#">Home</a><a href="#books">Our Books⌄</a><a href="#classes">By Class⌄</a><a href="#subjects">By Subject⌄</a><a href="#about">About Us</a><a href="#contact" class="pill">✉ Enquire Now →</a></nav></div></header>
 <main><div class="hero"><div class="container hero-grid"><div><div class="tag"><i>▣</i> Eduprint Book Catalogue</div><h1>EDUPRINT</h1><div class="strap">Learn <b>•</b> Practice <b>•</b> Excel</div><div class="actions"><a class="pill outline" href="#search">⌕ Search Books</a></div></div><div class="hero-art"><div class="bookpile"><div class="book"><span>EDUPRINT<small>LEARN · PRACTICE · EXCEL</small></span></div><div class="book"><span>Eduprint<small>EDUCATIONAL BOOK SERIES</small></span></div><div class="book"><span>Eduprint<small>LEARNING & DISCOVERY</small></span></div><div class="book"><span>Eduprint<small>BOOKS FOR EVERY CLASS</small></span></div></div><div class="floating">A brighter future starts here<em>Books for every learning stage</em></div></div></div><div class="catalogue-note">Eduprint educational books <span>•</span> School catalogue &amp; enquiries by SS International</div></div>
