@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100" role="img" aria-labelledby="title desc"><title id="title">SS Eduverse</title><desc id="desc">A simple, connected green SS monogram.</desc><text x="80" y="75" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="900" font-style="italic" letter-spacing="-12" fill="#16834e">SS</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-labelledby="title">
+  <title id="title">SS</title>
+  <text x="8" y="94" fill="#168B58" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="800" letter-spacing="-13">S</text>
+  <text x="103" y="94" fill="#8CCFF0" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="800" letter-spacing="-13">S</text>
+</svg>
