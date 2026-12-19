@@ -113,6 +113,31 @@ section{padding:clamp(58px,6vw,100px) 0}
  .mini{width:76px;flex-basis:76px}
  .book-info h3{font-size:15px}
 }
+
+/* Keep the full desktop composition in desktop-browser mode on tablets */
+@media (min-width:651px) and (max-width:900px){
+ .wrap{width:94%;max-width:none}
+ .hero-grid{grid-template-columns:1.05fr .95fr;gap:18px}
+ .hero-art{height:clamp(300px,38vw,390px)}
+ .blob{width:clamp(230px,30vw,290px);height:clamp(230px,30vw,290px)}
+ .big-book{width:clamp(150px,19vw,180px);height:clamp(215px,27vw,260px)}
+ .class-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .subject-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .book-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .subject{min-width:0;padding:clamp(12px,1.5vw,18px)}
+ .subject h3{font-size:clamp(13px,1.65vw,16px)}
+ .subject p{font-size:clamp(10px,1.2vw,12px)}
+ .class-card{min-width:0;padding:clamp(12px,1.5vw,18px)}
+ .class-card strong{font-size:clamp(16px,2.2vw,22px)}
+ .book-card{min-width:0;padding:10px;gap:11px}
+ .mini{width:clamp(58px,8vw,76px);flex-basis:clamp(58px,8vw,76px);height:104px}
+ .book-info h3{font-size:clamp(13px,1.65vw,16px)}
+ .links{gap:clamp(9px,1.2vw,14px);font-size:clamp(10px,1.15vw,12px)}
+ .brand{gap:8px}
+ .brand img{width:46px;height:46px}
+ .brand strong{font-size:clamp(17px,2vw,20px)}
+ .brand small{font-size:8px;letter-spacing:1.4px}
+}
 </style>
 </head>
 <body>
