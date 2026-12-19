@@ -212,8 +212,39 @@
     }
     /* Handles narrow desktop-mode viewports and browser zoom without forcing desktop columns */
     @media (max-width: 600px), (max-device-width: 600px) {
-      .hero-grid { grid-template-columns: 1fr; }
+      .wrap { width: calc(100% - 32px); }
+      .nav { min-height: 68px; }
+      .menu-toggle { display: inline-flex; }
+      .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; padding: 12px 20px 18px; border-bottom: 1px solid var(--line); background: var(--paper); flex-direction: column; align-items: stretch; gap: 0; }
+      .nav-links.is-open { display: flex; }
+      .nav-links a:not(.nav-cta) { padding: 12px 4px; border-bottom: 1px solid var(--line); }
+      .nav-links .nav-cta { margin-top: 12px; }
+      .hero { padding: 38px 0 30px; }
+      .hero-grid { display: flex; flex-direction: column; align-items: stretch; gap: 20px; }
+      .hero-copy { order: 0; }
+      .hero-art { order: 1; min-height: 285px; width: 100%; }
+      .book-stage { height: 285px; padding-inline: 2px; }
+      .hero-book { width: clamp(88px, 27vw, 112px); height: clamp(170px, 48vw, 205px); }
+      .book-cover { padding: 17px 9px 12px 17px; }
+      .cover-title { font-size: 19px; }
+      .cover-top, .cover-sub { font-size: 6px; }
+      .cover-number { font-size: 27px; }
+      .stage-caption { right: 0; font-size: 9px; }
+      .trust-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .trust-item { min-height: 68px; justify-content: flex-start; padding: 10px 9px; gap: 8px; }
+      .trust-item:nth-child(2) { border-right: 0; }
+      .trust-item:nth-child(3), .trust-item:nth-child(4) { border-bottom: 0; }
+      section { padding: 56px 0; }
+      .class-grid, .subject-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .class-link { min-height: 126px; padding: 17px 13px; }
+      .class-link:nth-child(2n) { border-right: 0; }
+      .subject-card { min-height: 155px; padding: 17px 14px; }
+      .catalogue-tools { align-items: flex-start; flex-direction: column; }
+      .searchbox { width: 100%; }
       .book-grid { grid-template-columns: 1fr; }
+      .about-grid { grid-template-columns: 1fr; }
+      .enquiry-panel { min-height: 230px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; gap: 12px; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
