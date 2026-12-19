@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 52" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 82 52" role="img" aria-labelledby="title desc">
   <title id="title">SS</title>
-  <desc id="desc">A clean two-letter monogram with a green S and a light-blue S.</desc>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="12">
-    <path d="M39 8H19c-8 0-12 4-12 10s4 10 12 10h10c8 0 12 4 12 10s-4 10-12 10H8" stroke="#168B58"/>
-    <path d="M104 8H84c-8 0-12 4-12 10s4 10 12 10h10c8 0 12 4 12 10s-4 10-12 10H73" stroke="#8CCFF0"/>
+  <desc id="desc">A compact two-tone SS monogram in the SS Eduverse lime and light-blue palette.</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="11">
+    <path d="M35 7H17C9 7 5 11 5 18s4 10 12 10h10c8 0 12 4 12 10s-4 10-12 10H5" stroke="#C9F36A"/>
+    <path d="M77 7H59c-8 0-12 4-12 11s4 10 12 10h10c8 0 12 4 12 10s-4 10-12 10H47" stroke="#9DB6FF"/>
   </g>
 </svg>
