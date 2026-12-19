@@ -240,6 +240,9 @@ footer{background:linear-gradient(110deg,#092b60 0%,#45317f 55%,#167b83 100%)}
 .hero-grid .actions{order:4!important}
 .learning-visual{transform:scale(.76) translateY(0)!important;transform-origin:center top!important}
 }
+
+/* Mobile hero order: illustration first, headline and CTA beneath it */
+@media(max-width:560px){.hero-grid{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:18px!important}.hero-grid>.hero-art{order:-1!important;width:100%!important;min-height:250px!important;margin:0!important}.hero-grid>:not(.hero-art){order:1!important;width:100%!important}.learning-visual{transform:scale(.76) translateY(0)!important;transform-origin:center top!important}.hero{padding-top:28px!important}}
 </style></head><body>
 <header><div class="container nav"><a class="logo" href="#"><img src="logo.svg" alt="SS logo"><span class="logo-copy"><strong>SS International</strong><small>BOOKS · KNOWLEDGE · GROWTH</small></span></a><nav class="navlinks"><a href="#">Home</a><a href="#books">Our Books⌄</a><a href="#classes">By Class⌄</a><a href="#subjects">By Subject⌄</a><a href="#about">About Us</a><a href="#contact" class="pill">✉ Enquire Now →</a></nav></div></header>
 <main><div class="hero"><div class="container hero-grid"><div><div class="tag"><i>▣</i> SS Publication Book Catalogue</div><h1>SS PUBLICATION</h1><div class="strap">Learn <b>•</b> Practice <b>•</b> Excel</div><div class="actions"><a class="pill outline" href="#search">⌕ Search Books</a></div></div><div class="hero-art"><div class="learning-visual" aria-label="Colorful illustration celebrating learning">
