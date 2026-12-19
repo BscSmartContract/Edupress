@@ -55,7 +55,65 @@ footer{background:#0b2b24;border-top:1px solid #ffffff1c}
 .cart-actions button.secondary{background:#dcebd2;color:#12382f}
 .cart-hint{font-size:10px;line-height:1.5;color:#748175;margin-top:14px}
 @media(max-width:650px){.shop-note{align-items:flex-start;flex-wrap:wrap}.shop-note button{margin-left:42px}.cart-pill{justify-content:center}}
-.brand img{width:54px;height:54px;object-fit:contain}.brand{gap:14px}.brand strong{font-size:23px;letter-spacing:.3px}.brand small{font-size:9px;letter-spacing:2.5px}@media(max-width:650px){.brand img{width:52px;height:52px}.brand{gap:11px}.brand strong{font-size:20px}.brand small{font-size:8px;letter-spacing:1.8px}}\n</style>
+.brand img{width:54px;height:54px;object-fit:contain}.brand{gap:14px}.brand strong{font-size:23px;letter-spacing:.3px}.brand small{font-size:9px;letter-spacing:2.5px}@media(max-width:650px){.brand img{width:52px;height:52px}.brand{gap:11px}.brand strong{font-size:20px}.brand small{font-size:8px;letter-spacing:1.8px}}\n
+/* Stable desktop composition across browser zoom levels */
+html{font-size:clamp(14px,.95vw,18px)}
+.wrap{width:92vw;max-width:1800px}
+.nav{min-height:clamp(68px,5.2vw,92px);height:auto}
+.brand img{width:clamp(46px,4vw,66px);height:clamp(46px,4vw,66px)}
+.brand strong{font-size:clamp(19px,1.65vw,29px)}
+.brand small{font-size:clamp(8px,.68vw,11px);letter-spacing:clamp(1.4px,.18vw,2.8px)}
+.links{gap:clamp(14px,2vw,32px);font-size:clamp(12px,.92vw,16px)}
+.pill,.btn{font-size:clamp(12px,.9vw,15px);padding:clamp(11px,.95vw,16px) clamp(16px,1.5vw,25px)}
+h1{font-size:clamp(54px,6.4vw,112px);letter-spacing:clamp(-7px,-.45vw,-3px)}
+.intro{font-size:clamp(14px,1.15vw,19px)}
+.hero{padding:clamp(42px,5vw,82px) 0 clamp(48px,5.8vw,94px)}
+.hero-art{height:clamp(330px,34vw,520px)}
+.blob{width:clamp(250px,27vw,420px);height:clamp(250px,27vw,420px)}
+.big-book{width:clamp(160px,16vw,235px);height:clamp(225px,23vw,330px)}
+.book-name{font-size:clamp(28px,2.8vw,42px)}
+section{padding:clamp(58px,6vw,100px) 0}
+.heading{font-size:clamp(38px,4.4vw,72px)}
+.class-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.subject-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.book-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.subject{min-height:clamp(145px,12vw,190px);padding:clamp(16px,1.6vw,26px)}
+.subject h3{font-size:clamp(15px,1.25vw,20px)}
+.subject p{font-size:clamp(11px,.85vw,14px)}
+.class-card{min-height:clamp(155px,14vw,210px);padding:clamp(16px,1.6vw,25px)}
+.class-card strong{font-size:clamp(20px,1.9vw,30px)}
+.book-info h3{font-size:clamp(15px,1.2vw,19px)}
+.book-info p,.book-info a{font-size:clamp(10px,.8vw,13px)}
+/* Tablet and phone layouts only engage at genuinely narrow CSS viewports */
+@media(max-width:760px){
+ .hero-grid{grid-template-columns:1fr .85fr;gap:12px}
+ .class-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .subject-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .book-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+ .wrap{width:calc(100% - 34px)}
+ .nav{height:68px}
+ .menu{display:block}
+ .links{display:none;position:absolute;top:68px;left:0;right:0;background:#123f32;padding:15px 22px 22px;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid #ffffff22}
+ .links.open{display:flex}
+ .links a{padding:13px 3px}
+ .links .pill{margin-top:10px}
+ .hero-grid{display:flex;flex-direction:column;align-items:stretch;gap:2px}
+ h1{font-size:clamp(48px,13vw,72px);letter-spacing:-4px}
+ .hero-art{height:300px}
+ .class-grid,.subject-grid,.book-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .about-grid{grid-template-columns:1fr;gap:30px}
+ .foot{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:390px){
+ .class-grid,.subject-grid,.book-grid{grid-template-columns:1fr 1fr}
+ .class-card strong{font-size:18px}
+ .book-card{padding:12px;gap:12px}
+ .mini{width:76px;flex-basis:76px}
+ .book-info h3{font-size:15px}
+}
+</style>
 </head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#" aria-label="SS Eduverse home"><img src="logo.svg" alt="SS logo"><span><strong>SS EDUVERSE</strong><small>WHERE LEARNING COMES ALIVE</small></span></a><button class="menu" aria-label="Open menu" aria-expanded="false">☰</button><nav class="links" aria-label="Main navigation"><a href="#classes">Explore</a><a href="#subjects">Subjects</a><a href="#books">Bookstore</a><a href="#about">Our world</a><a class="pill" href="#contact">For schools ↗</a><button class="cart-pill" id="openCart" type="button">My booklist <b id="cartCount">0</b></button></nav></div></header>
