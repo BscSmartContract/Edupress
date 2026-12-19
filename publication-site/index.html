@@ -267,6 +267,55 @@ footer{background:linear-gradient(110deg,#092b60 0%,#45317f 55%,#167b83 100%)}
 .visual-caption{left:40px!important;bottom:0!important}
 @media(max-width:900px){.hero{padding:24px 0 30px!important}.hero-grid{display:flex!important;flex-direction:column!important;gap:16px!important;align-items:stretch!important}.hero-grid>.hero-art{order:0!important;width:100%!important;min-height:300px!important;height:300px!important;display:flex!important;justify-content:center!important;align-items:center!important}.hero-grid>div:not(.hero-art){order:1!important;width:100%!important}.learning-visual{width:360px!important;height:300px!important;transform:none!important}.open-book-art{left:45px!important;top:100px!important;width:250px!important;height:150px!important}.page{width:123px!important;height:140px!important}.book-spine{left:121px!important;height:128px!important}.card-orange{left:0!important;top:20px!important}.card-purple{right:0!important;top:30px!important}.card-teal{right:4px!important;bottom:12px!important}.visual-caption{left:25px!important;bottom:-2px!important}}
 @media(max-width:560px){.hero{padding:16px 0 26px!important}.hero-grid{gap:12px!important}.hero-grid>.hero-art{min-height:260px!important;height:260px!important}.learning-visual{width:320px!important;height:260px!important;max-width:100%!important}.open-book-art{left:35px!important;top:85px!important;width:225px!important;height:130px!important}.page{width:111px!important;height:122px!important;border-radius:12px 4px 4px 9px!important}.book-spine{left:109px!important;top:5px!important;height:115px!important}.page-lines{left:15px!important;right:12px!important;top:18px!important;height:45px!important}.page-mark{font-size:44px!important;left:15px!important;bottom:12px!important}.page-right .page-mark{right:15px!important}.learning-card{width:105px!important;height:76px!important;padding:11px 12px!important;border-radius:14px!important}.learning-card b{font-size:16px!important}.learning-card i{font-size:19px!important;right:10px!important;top:8px!important}.learning-card span{font-size:8px!important}.card-orange{left:0!important;top:12px!important}.card-purple{right:0!important;top:22px!important}.card-teal{right:0!important;bottom:10px!important}.visual-caption{left:18px!important;bottom:-1px!important;padding:10px 13px!important;gap:9px!important}.visual-caption strong{font-size:12px!important}.visual-caption small{font-size:10px!important}.hero h1{font-size:clamp(38px,10vw,52px)!important;line-height:1.02!important;overflow-wrap:anywhere!important}.nav{gap:10px!important}.logo{min-width:0!important}.logo-copy strong{font-size:16px!important}.logo-copy small{font-size:8px!important;letter-spacing:.1em!important}.nav .pill{flex-shrink:0!important;white-space:nowrap!important;font-size:12px!important;padding:12px 14px!important;max-width:none!important}}
+
+/* Small-screen device override: Chrome "Desktop site" and browser zoom must not force a cramped desktop grid */
+.trustbar{grid-column:1/-1!important;width:100%!important;margin-top:18px!important}
+@media(max-device-width:600px){
+.container{width:min(100% - 28px,560px)!important;margin-inline:auto!important}
+header{position:sticky!important;top:0!important}
+.nav{height:64px!important;gap:8px!important}
+.logo{gap:8px!important;min-width:0!important}
+.logo img{width:40px!important;height:42px!important}
+.logo-copy{padding-left:9px!important;border-left-width:1px!important}
+.logo-copy strong{font-size:16px!important;white-space:nowrap!important}
+.logo-copy small{font-size:8px!important;letter-spacing:.08em!important}
+.navlinks{gap:0!important}
+.navlinks a:not(.pill){display:none!important}
+.navlinks .pill{font-size:11px!important;padding:11px 12px!important;white-space:nowrap!important}
+.hero{padding:18px 0 24px!important;background:linear-gradient(145deg,#fff8ef 0%,#fff1e3 48%,#edf7f1 100%)!important;overflow:hidden!important}
+.hero:before,.hero:after{display:none!important}
+.hero-grid{display:flex!important;flex-direction:column!important;gap:8px!important;align-items:stretch!important}
+.hero-grid>.hero-art{order:0!important;width:100%!important;min-height:255px!important;height:255px!important;margin:0!important;overflow:visible!important}
+.hero-grid>div:not(.hero-art){order:1!important;width:100%!important}
+.learning-visual{width:min(320px,100%)!important;height:255px!important;max-width:100%!important;transform:none!important}
+.open-book-art{left:35px!important;top:85px!important;width:225px!important;height:130px!important}
+.page{width:111px!important;height:122px!important}
+.book-spine{left:109px!important;top:5px!important;height:115px!important}
+.card-orange{left:0!important;top:12px!important}
+.card-purple{right:0!important;top:22px!important}
+.card-teal{right:0!important;bottom:10px!important}
+.visual-caption{left:18px!important;bottom:-1px!important}
+.hero h1{font-size:clamp(38px,10vw,52px)!important;line-height:1.02!important}
+.hero p{font-size:15px!important}
+.trustbar{width:100%!important;margin:16px auto 0!important}
+.trust{grid-template-columns:repeat(2,minmax(0,1fr))!important;padding:10px!important;border-radius:16px!important}
+.trustitem{display:flex!important;justify-content:flex-start!important;padding:8px!important;border:0!important;gap:8px!important}
+.trustitem:nth-child(5){display:none!important}
+.trustitem strong{font-size:11px!important}
+.levels{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
+.level{min-height:76px!important;padding:12px!important}
+.subjectgrid,.catalogue{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+.subject{padding:15px!important}
+.bookcard{padding:12px!important;gap:10px!important;min-width:0!important}
+.cover{width:54px!important;height:76px!important;font-size:11px!important}
+.bookcard h3{font-size:12px!important}
+.bookcard p,.bookcard a{font-size:10px!important}
+.aboutgrid{grid-template-columns:1fr!important;gap:22px!important}
+.aboutgrid h2{font-size:30px!important}
+.enquiry{padding:24px!important}
+section{padding:42px 0!important}
+.foot{flex-direction:column!important;align-items:flex-start!important}
+}
 </style></head><body>
 <header><div class="container nav"><a class="logo" href="#"><img src="logo.svg" alt="SS logo"><span class="logo-copy"><strong>SS International</strong><small>BOOKS · KNOWLEDGE · GROWTH</small></span></a><nav class="navlinks"><a href="#">Home</a><a href="#books">Our Books⌄</a><a href="#classes">By Class⌄</a><a href="#subjects">By Subject⌄</a><a href="#about">About Us</a><a href="#contact" class="pill">✉ Enquire Now →</a></nav></div></header>
 <main><div class="hero"><div class="container hero-grid"><div class="hero-art"><div class="learning-visual" aria-label="Colorful illustration celebrating learning">
