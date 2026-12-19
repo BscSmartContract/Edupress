@@ -1,330 +1,448 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SS Publication | Educational Book Catalogue — SS International</title><meta name="description" content="Explore SS Publication educational books by class and subject. Browse the catalogue and enquire about school book availability through SS International."><meta name="theme-color" content="#0752a5">
-<style>
-:root{--blue:#0752a5;--navy:#092b60;--sky:#eaf4ff;--ink:#122b50;--muted:#62758f;--line:#dce8f7;--white:#fff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Inter,"Segoe UI",Arial,sans-serif;background:#fff}a{text-decoration:none;color:inherit}.container{width:min(1200px,92%);margin:auto}
-header{position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid #e5edf8}.nav{height:82px;display:flex;align-items:center;justify-content:space-between}.logo{display:flex;align-items:center;gap:14px}.logo img{width:62px;height:52px;object-fit:contain}.logo-copy{border-left:2px solid #b7cbe4;padding-left:14px}.logo-copy strong{font-size:22px;letter-spacing:-.04em;color:var(--navy)}.logo-copy small{display:block;font-size:11px;letter-spacing:.12em;color:#536b8b;margin-top:4px}.navlinks{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:600}.navlinks a:hover{color:var(--blue)}.pill{display:inline-flex;align-items:center;gap:10px;background:var(--blue);color:white;padding:14px 22px;border-radius:50px;font-size:14px;font-weight:700;box-shadow:0 8px 22px #0752a526;transition:.2s}.pill:hover{transform:translateY(-2px);background:#063f80}.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 76% 40%,#d8eaff 0%,#edf6ff 34%,#fff 75%);padding:68px 0 46px}.hero:before{content:"SS";position:absolute;right:25%;top:20px;font-family:Georgia,serif;font-size:340px;font-weight:900;letter-spacing:-.15em;color:#0752a506;pointer-events:none}.hero:after{content:"";position:absolute;right:-160px;top:-170px;width:500px;height:600px;background:linear-gradient(145deg,#0c62b8,#063775);transform:rotate(38deg);border-radius:80px;opacity:.95}.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;position:relative;z-index:1}.tag{display:inline-flex;align-items:center;gap:9px;background:#d8edff;color:var(--blue);border:1px solid #b7ddff;border-radius:50px;padding:9px 15px;font-size:13px;font-weight:750}.tag i{width:22px;height:22px;display:grid;place-items:center;background:var(--blue);color:white;border-radius:50%;font-style:normal}.hero h1{font-size:clamp(48px,6.5vw,82px);line-height:.98;letter-spacing:-.065em;color:var(--navy);margin:23px 0 14px}.hero h1 span{color:#1269c4}.strap{font-size:clamp(20px,2.5vw,29px);font-weight:600;color:#31557e;letter-spacing:-.03em}.strap b{color:#1670ce;padding:0 8px}.hero p{font-size:17px;line-height:1.7;color:#536b8b;max-width:550px;margin:24px 0}.actions{display:flex;gap:13px;flex-wrap:wrap}.pill.outline{background:#fff;color:var(--navy);border:1.5px solid #7ea5d6;box-shadow:none}.hero-art{min-height:360px;display:flex;align-items:center;justify-content:center;position:relative}.bookpile{width:min(470px,100%);position:relative;transform:rotate(-5deg);filter:drop-shadow(0 24px 20px #173c7025)}.book{height:118px;margin:0 0 12px 22px;border-radius:9px 16px 16px 9px;position:relative;display:flex;align-items:center;padding:24px 35px;color:white;font-size:28px;font-weight:850;letter-spacing:-.03em;box-shadow:inset 0 -7px 0 #00000018,inset 12px 0 0 #ffffff22}.book:after{content:"";position:absolute;right:0;top:10px;bottom:10px;width:25%;background:repeating-linear-gradient(0deg,#f7f9fc 0 3px,#dce3ec 3px 4px);border-radius:0 8px 8px 0;opacity:.92}.book:nth-child(1){background:linear-gradient(120deg,#0c60bd,#083d83);width:94%;z-index:3}.book:nth-child(2){background:linear-gradient(120deg,#f18a20,#c65d10);width:88%;margin-left:40px;z-index:2}.book:nth-child(3){background:linear-gradient(120deg,#199a75,#087054);width:82%;margin-left:55px;z-index:1}.book:nth-child(4){background:linear-gradient(120deg,#7356b7,#45317f);width:76%;margin-left:70px}.book span{position:relative;z-index:2}.book small{display:block;font-size:10px;letter-spacing:.15em;margin-top:8px;opacity:.8}.floating{position:absolute;right:0;bottom:5px;background:white;border:1px solid #d8e8fb;border-radius:18px;padding:18px 22px;box-shadow:0 12px 40px #1d47731c;z-index:5;font-size:14px;font-weight:750;color:var(--navy)}.floating em{display:block;color:var(--muted);font-size:12px;font-weight:500;margin-top:5px;font-style:normal}
-.trustbar{position:relative;z-index:4;margin-top:-1px}.trust{display:grid;grid-template-columns:repeat(5,1fr);background:white;border:1px solid #dbe8f8;border-radius:22px;padding:20px 12px;box-shadow:0 14px 38px #0a4c9510}.trustitem{display:flex;align-items:center;justify-content:center;gap:12px;padding:8px 12px;border-right:1px solid #c9dcf4}.trustitem:last-child{border:0}.trusticon{font-size:25px;color:var(--blue)}.trustitem strong{font-size:13px;line-height:1.45}
-section{padding:78px 0}.catalogue-note{position:relative;z-index:2;text-align:center;margin:30px auto 0;padding:13px 22px;width:fit-content;max-width:92%;border:1px solid #d9e7f3;border-radius:40px;background:#fffdf9;color:#31557e;font-size:13px;font-weight:650;box-shadow:0 5px 18px #123d7009}.catalogue-note span{color:#e66d47;padding:0 7px}.center{text-align:center}.kicker{font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#1670ce}.heading{font-size:clamp(30px,4vw,44px);letter-spacing:-.045em;margin:13px 0;color:var(--navy)}.subheading{color:var(--muted);font-size:16px;line-height:1.6}.levels{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:35px}.level{border:1px solid #dce8f7;background:linear-gradient(145deg,#f5faff,#fff);border-radius:18px;padding:22px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:100px;transition:.2s}.level:hover{border-color:#80b3ed;box-shadow:0 12px 28px #0752a510;transform:translateY(-3px)}.level strong{font-size:15px}.level small{display:block;color:var(--muted);font-size:11px;margin-top:5px}.arrow{width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:#e5f1ff;color:var(--blue);font-size:19px;flex-shrink:0}
-.subjectsection{background:linear-gradient(180deg,#f5f9ff,#fff)}.subjectgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}.subject{padding:25px;border:1px solid var(--line);border-radius:16px;background:#fff;transition:.2s}.subject:hover{transform:translateY(-3px);box-shadow:0 12px 30px #123d7010}.subjecticon{width:46px;height:46px;background:#e7f2ff;color:var(--blue);display:grid;place-items:center;border-radius:13px;font-size:22px;margin-bottom:17px}.subject h3{font-size:16px;margin:0 0 8px}.subject p{font-size:13px;line-height:1.5;color:var(--muted);margin:0}
-.catalogue{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}.bookcard{display:flex;gap:18px;border:1px solid var(--line);border-radius:15px;padding:20px;background:white}.cover{width:75px;height:102px;flex-shrink:0;border-radius:5px;background:linear-gradient(145deg,#1c73c9,#0a2e64);color:white;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:900;letter-spacing:.06em;box-shadow:4px 5px 0 #d5e1ef}.bookcard h3{font-size:15px;margin:5px 0 8px}.bookcard p{font-size:12px;color:var(--muted);margin:0 0 13px}.bookcard a{font-size:12px;font-weight:750;color:var(--blue)}.searchbox{display:flex;max-width:540px;margin:25px auto 0;border:1px solid #cbdcf0;padding:6px;border-radius:50px;background:white}.searchbox input{flex:1;min-width:0;border:0;outline:0;padding:12px 18px;font-size:14px;background:transparent}.searchbox button{border:0}
-.aboutgrid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.aboutgrid h2{font-size:38px;line-height:1.1;letter-spacing:-.04em;color:var(--navy)}.aboutgrid p{color:var(--muted);line-height:1.7}.enquiry{background:linear-gradient(120deg,#0a3976,#075cb1);color:white;border-radius:22px;padding:35px}.enquiry h3{font-size:25px;margin:0 0 12px}.enquiry p{color:#d7e8ff}.enquiry .pill{background:white;color:var(--navy);box-shadow:none}
-footer{background:#081f43;color:white;padding:35px 0}.foot{display:flex;justify-content:space-between;align-items:center;gap:20px}.foot small{color:#b5c9e2;line-height:1.6}.foot strong{font-size:20px}
-@media(max-width:900px){.navlinks{gap:14px}.navlinks a:not(.pill){display:none}.hero-grid{grid-template-columns:1fr}.hero-art{min-height:300px}.trust{grid-template-columns:repeat(3,1fr)}.trustitem:nth-child(3){border:0}.trustitem:nth-child(n+4){display:none}.levels{grid-template-columns:repeat(3,1fr)}.subjectgrid{grid-template-columns:repeat(2,1fr)}.catalogue{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.catalogue-note{font-size:11px;line-height:1.5;border-radius:14px;padding:11px 15px}.catalogue-note span{display:none}.nav{height:68px}.logo img{width:45px}.logo-copy strong{font-size:18px}.logo-copy small{font-size:9px}.hero{padding:48px 0 35px}.hero h1{font-size:52px}.hero p{font-size:15px}.hero-art{min-height:245px}.book{height:76px;font-size:21px;padding:15px 22px}.book:after{width:22%}.floating{font-size:12px;padding:12px 15px}.trust{grid-template-columns:repeat(2,1fr);padding:12px}.trustitem{justify-content:flex-start;border:0;padding:10px}.trustitem:nth-child(3){display:none}.levels{grid-template-columns:repeat(2,1fr);gap:10px}.level{padding:15px 12px;min-height:82px}.level strong{font-size:13px}.subjectgrid,.catalogue{grid-template-columns:1fr}.aboutgrid{grid-template-columns:1fr}.foot{align-items:flex-start;flex-direction:column}section{padding:55px 0}}
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4ed">
+  <meta name="description" content="Explore SS Publication educational books by class and subject. Browse the catalogue and enquire about school book availability.">
+  <title>SS Publication — Books for curious minds</title>
+  <style>
+    /* Design approach adapted from unslop by Damir Sokolovsky: https://github.com/heydamir/unslop (CC BY 4.0) */
+    :root {
+      color-scheme: light;
+      --paper: #f7f4ed;
+      --paper-deep: #eee9df;
+      --surface: #fffefa;
+      --ink: #202a36;
+      --ink-soft: #586575;
+      --muted: #78818b;
+      --line: #dedbd3;
+      --blue: #174f91;
+      --blue-dark: #103b6d;
+      --blue-pale: #e5edf5;
+      --orange: #d96d3d;
+      --green: #477e68;
+      --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+      --sans: "Aptos", "Segoe UI", Arial, sans-serif;
+      --content: 1240px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    button, input { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    .wrap { width: min(var(--content), calc(100% - 64px)); margin-inline: auto; }
+    .site-header { position: sticky; top: 0; z-index: 30; background: rgba(247,244,237,.96); border-bottom: 1px solid var(--line); }
+    .nav { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; min-width: 0; }
+    .brand-mark { width: 48px; height: 42px; object-fit: contain; display: block; mix-blend-mode: multiply; }
+    .brand-name { display: flex; flex-direction: column; gap: 2px; }
+    .brand-name strong { font-family: var(--serif); font-size: 23px; line-height: 1; font-weight: 600; letter-spacing: -.035em; color: var(--blue-dark); white-space: nowrap; }
+    .brand-name span { color: var(--muted); font-size: 10px; letter-spacing: .12em; }
+    .nav-links { display: flex; align-items: center; gap: 28px; color: #4d5966; font-size: 14px; }
+    .nav-links a:not(.nav-cta):hover { color: var(--blue); }
+    .nav-cta, .button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 19px; border: 1px solid var(--blue); border-radius: 8px; background: var(--blue); color: white; font-size: 14px; font-weight: 600; transition: background-color .18s ease, border-color .18s ease, color .18s ease; }
+    .nav-cta:hover, .button:hover { background: var(--blue-dark); border-color: var(--blue-dark); }
+    .menu-toggle { display: none; width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); align-items: center; justify-content: center; cursor: pointer; }
+    .menu-toggle svg { width: 19px; height: 19px; }
+    .hero { position: relative; overflow: hidden; padding: 76px 0 70px; background: var(--paper); }
+    .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--line); }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, .92fr) minmax(440px, 1.08fr); align-items: center; gap: clamp(32px, 5vw, 76px); }
+    .eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 22px; color: var(--blue); font-size: 12px; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 26px; height: 1px; background: var(--orange); }
+    h1, h2, h3, p { margin-top: 0; }
+    .hero h1 { max-width: 590px; margin: 0; color: var(--blue-dark); font-family: var(--serif); font-size: clamp(54px, 6.2vw, 82px); font-weight: 500; letter-spacing: -.055em; line-height: .99; }
+    .hero h1 em { color: var(--orange); font-style: normal; }
+    .hero-lede { max-width: 490px; margin: 24px 0 0; color: var(--ink-soft); font-size: 17px; line-height: 1.7; }
+    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 30px; }
+    .button.secondary { background: transparent; color: var(--blue-dark); border-color: #aebdca; }
+    .button.secondary:hover { background: var(--blue-pale); border-color: var(--blue); }
+    .hero-note { margin: 20px 0 0; color: var(--muted); font-size: 12px; }
+    .hero-art { min-width: 0; min-height: 450px; display: flex; align-items: center; justify-content: center; position: relative; }
+    .book-stage { position: relative; width: min(100%, 620px); height: 430px; display: flex; align-items: flex-end; justify-content: center; padding: 0 24px 28px; isolation: isolate; }
+    .stage-backdrop { position: absolute; inset: 18px 8px 22px; border: 1px solid #e1d9cb; background: #f0eadf; border-radius: 3px; z-index: -2; }
+    .stage-light { position: absolute; width: 300px; height: 300px; right: 8%; top: 0; border-radius: 50%; background: #e6ddce; opacity: .65; z-index: -1; }
+    .book-row { display: flex; align-items: flex-end; justify-content: center; gap: 0; width: 100%; padding-bottom: 12px; border-bottom: 5px solid #c9bba5; box-shadow: 0 8px 0 #e0d8ca; }
+    .hero-book { position: relative; width: clamp(118px, 14vw, 166px); height: clamp(220px, 25vw, 292px); flex: 0 1 166px; margin-left: -9px; border-radius: 3px 7px 7px 3px; transform-origin: bottom center; box-shadow: 9px 9px 0 rgba(34,42,49,.12), 14px 18px 25px rgba(37,43,49,.15); overflow: visible; }
+    .hero-book:first-child { margin-left: 0; transform: rotate(-7deg) translateY(-4px); z-index: 1; }
+    .hero-book:nth-child(2) { transform: rotate(-1deg) translateY(-12px); z-index: 3; }
+    .hero-book:nth-child(3) { transform: rotate(6deg) translateY(-1px); z-index: 2; }
+    .hero-book::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 13px; background: linear-gradient(90deg, rgba(0,0,0,.28), rgba(255,255,255,.13)); border-right: 1px solid rgba(255,255,255,.25); border-radius: 3px 0 0 3px; z-index: 2; }
+    .hero-book::after { content: ""; position: absolute; left: 5px; right: -5px; bottom: -8px; height: 9px; background: #e5dfd2; border: 1px solid #c9c0b2; transform: skewX(24deg); z-index: -1; }
+    .book-cover { position: absolute; inset: 0; padding: 23px 15px 18px 23px; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid rgba(0,0,0,.12); color: #fff; overflow: hidden; }
+    .cover-blue { background: #174f91; }
+    .cover-terracotta { background: #bd5e3c; }
+    .cover-green { background: #477e68; }
+    .cover-top { font-size: 8px; letter-spacing: .16em; text-transform: uppercase; opacity: .86; }
+    .cover-title { position: relative; z-index: 1; font-family: var(--serif); font-size: clamp(21px, 2.6vw, 31px); line-height: .98; letter-spacing: -.035em; }
+    .cover-sub { display: block; margin-top: 9px; font-family: var(--sans); font-size: 8px; line-height: 1.35; letter-spacing: .1em; text-transform: uppercase; opacity: .88; }
+    .cover-number { align-self: flex-end; font-family: var(--serif); font-size: 35px; line-height: 1; opacity: .85; }
+    .cover-ornament { position: absolute; width: 90px; height: 90px; right: -25px; top: 52px; border: 1px solid rgba(255,255,255,.35); border-radius: 50%; }
+    .cover-ornament::after { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(255,255,255,.28); border-radius: 50%; }
+    .stage-caption { position: absolute; right: 12px; bottom: 2px; color: var(--muted); font-size: 11px; letter-spacing: .04em; }
+    .trust-strip { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: rgba(255,254,250,.62); }
+    .trust-item { display: flex; align-items: center; justify-content: center; gap: 11px; min-height: 82px; padding: 14px 18px; border-right: 1px solid var(--line); }
+    .trust-item:last-child { border-right: 0; }
+    .trust-mark { width: 28px; height: 28px; display: grid; place-items: center; flex: 0 0 auto; border: 1px solid #c9d5df; border-radius: 50%; color: var(--blue); font-family: var(--serif); font-size: 15px; }
+    .trust-item span:last-child { color: #4e5a66; font-size: 13px; line-height: 1.35; }
+    section { padding: 88px 0; }
+    .section-head { max-width: 690px; margin-bottom: 34px; }
+    .section-kicker { margin-bottom: 12px; color: var(--orange); font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+    .section-title { margin: 0; color: var(--blue-dark); font-family: var(--serif); font-size: clamp(36px, 4.3vw, 54px); font-weight: 500; letter-spacing: -.045em; line-height: 1.06; }
+    .section-desc { max-width: 570px; margin: 14px 0 0; color: var(--ink-soft); font-size: 15px; line-height: 1.7; }
+    .class-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .class-link { min-height: 146px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; padding: 22px 18px; border-right: 1px solid var(--line); transition: background-color .18s ease; }
+    .class-link:last-child { border-right: 0; }
+    .class-link:hover { background: #eee9df; }
+    .class-index { color: var(--orange); font-family: var(--serif); font-size: 16px; }
+    .class-link strong { display: block; color: var(--ink); font-family: var(--serif); font-size: 20px; font-weight: 500; line-height: 1.15; }
+    .class-link small { display: block; margin-top: 7px; color: var(--muted); font-size: 12px; }
+    .class-arrow { align-self: flex-end; color: var(--blue); font-size: 21px; line-height: 1; }
+    .subject-section { background: #eeebe3; }
+    .subject-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid #d8d3c8; border-left: 1px solid #d8d3c8; }
+    .subject-card { min-height: 170px; padding: 23px 22px; background: transparent; border-right: 1px solid #d8d3c8; border-bottom: 1px solid #d8d3c8; transition: background-color .18s ease; }
+    .subject-card:hover { background: #f8f5ee; }
+    .subject-symbol { width: 34px; height: 34px; display: grid; place-items: center; margin-bottom: 20px; border: 1px solid #c9d1d5; border-radius: 50%; color: var(--blue); font-family: var(--serif); font-size: 16px; }
+    .subject-card h3 { margin: 0 0 7px; color: var(--ink); font-family: var(--serif); font-size: 19px; font-weight: 500; }
+    .subject-card p { max-width: 230px; margin: 0; color: var(--ink-soft); font-size: 12px; line-height: 1.55; }
+    .catalogue-section { background: var(--surface); }
+    .catalogue-tools { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin: 26px 0 24px; }
+    .searchbox { display: flex; width: min(100%, 460px); min-height: 48px; border: 1px solid #cfcfc8; border-radius: 8px; background: white; overflow: hidden; }
+    .searchbox:focus-within { border-color: var(--blue); outline: 3px solid rgba(23,79,145,.12); }
+    .searchbox input { width: 100%; min-width: 0; padding: 0 15px; border: 0; outline: 0; background: transparent; color: var(--ink); font-size: 14px; }
+    .searchbox button { flex: 0 0 auto; min-width: 94px; border: 0; border-left: 1px solid #cfcfc8; background: var(--blue); color: white; font-size: 13px; font-weight: 600; cursor: pointer; }
+    .result-count { margin: 0; color: var(--muted); font-size: 12px; }
+    .book-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .book-card { display: flex; align-items: flex-start; gap: 17px; min-width: 0; padding: 18px; border: 1px solid #e3e0d9; background: #fffefa; }
+    .mini-cover { position: relative; width: 76px; height: 104px; flex: 0 0 76px; display: flex; flex-direction: column; justify-content: space-between; padding: 11px 9px 9px 13px; border-radius: 2px 4px 4px 2px; background: var(--cover, #174f91); color: white; box-shadow: 4px 4px 0 #d8d3c9, 7px 8px 12px rgba(34,42,49,.12); overflow: hidden; }
+    .mini-cover::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: rgba(0,0,0,.2); border-right: 1px solid rgba(255,255,255,.25); }
+    .mini-cover strong { position: relative; font-family: var(--serif); font-size: 13px; font-weight: 500; line-height: 1.05; }
+    .mini-cover small { position: relative; font-size: 7px; letter-spacing: .1em; text-transform: uppercase; }
+    .book-info { min-width: 0; }
+    .sample-label { display: inline-block; margin-bottom: 7px; color: var(--orange); font-size: 9px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+    .book-info h3 { margin: 0 0 7px; color: var(--ink); font-family: var(--serif); font-size: 19px; font-weight: 500; line-height: 1.15; }
+    .book-info p { margin: 0 0 13px; color: var(--ink-soft); font-size: 12px; line-height: 1.45; }
+    .book-info a { color: var(--blue); font-size: 12px; font-weight: 600; }
+    .book-info a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .empty-state { display: none; padding: 36px 20px; border: 1px dashed #cfcfc8; color: var(--ink-soft); text-align: center; font-size: 14px; }
+    .catalogue-footnote { margin: 20px 0 0; color: var(--muted); font-size: 11px; line-height: 1.6; }
+    .about-grid { display: grid; grid-template-columns: 1fr .85fr; align-items: stretch; gap: clamp(30px, 6vw, 82px); }
+    .about-copy { max-width: 600px; }
+    .about-copy p { color: var(--ink-soft); font-size: 15px; line-height: 1.75; }
+    .about-copy .section-title { margin-bottom: 22px; }
+    .enquiry-panel { display: flex; flex-direction: column; justify-content: space-between; min-height: 270px; padding: 30px; background: var(--blue-dark); color: white; }
+    .enquiry-panel .section-kicker { color: #f0b08e; }
+    .enquiry-panel h3 { max-width: 360px; margin: 0 0 14px; font-family: var(--serif); font-size: 32px; font-weight: 500; line-height: 1.1; }
+    .enquiry-panel p { max-width: 390px; margin: 0 0 24px; color: #d9e3ed; font-size: 13px; line-height: 1.65; }
+    .enquiry-panel .button { align-self: flex-start; background: var(--paper); border-color: var(--paper); color: var(--blue-dark); }
+    .enquiry-panel .button:hover { background: white; }
+    footer { padding: 30px 0; background: #1e2b38; color: white; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .footer-brand { font-family: var(--serif); font-size: 21px; }
+    .footer-note { margin: 5px 0 0; color: #c3cbd2; font-size: 11px; line-height: 1.6; }
+    .footer-link { color: #e9b08f; font-size: 12px; }
+    :focus-visible { outline: 3px solid rgba(23,79,145,.35); outline-offset: 3px; }
+    @media (max-width: 1050px) {
+      .wrap { width: min(var(--content), calc(100% - 48px)); }
+      .hero-grid { grid-template-columns: minmax(0, .9fr) minmax(360px, 1.1fr); gap: 28px; }
+      .hero-art { min-height: 390px; }
+      .book-stage { height: 390px; padding-inline: 10px; }
+      .hero-book { width: 145px; height: 255px; }
+      .book-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .nav-links { gap: 18px; }
+    }
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 40px, 620px); }
+      .nav { min-height: 68px; }
+      .menu-toggle { display: inline-flex; }
+      .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; padding: 12px 20px 18px; border-bottom: 1px solid var(--line); background: var(--paper); flex-direction: column; align-items: stretch; gap: 0; }
+      .nav-links.is-open { display: flex; }
+      .nav-links a:not(.nav-cta) { padding: 12px 4px; border-bottom: 1px solid var(--line); }
+      .nav-links .nav-cta { margin-top: 12px; }
+      .hero { padding: 48px 0 38px; }
+      .hero-grid { display: flex; flex-direction: column; align-items: stretch; gap: 28px; }
+      .hero-copy { order: 0; }
+      .hero-art { order: 1; width: 100%; min-height: 330px; }
+      .hero h1 { max-width: 620px; font-size: clamp(46px, 10vw, 68px); }
+      .hero-lede { margin-top: 17px; font-size: 15px; }
+      .hero-actions { margin-top: 22px; }
+      .book-stage { width: min(100%, 520px); height: 330px; padding-bottom: 24px; }
+      .hero-book { width: clamp(105px, 24vw, 145px); height: clamp(190px, 44vw, 245px); }
+      .cover-title { font-size: clamp(19px, 5vw, 26px); }
+      .trust-strip { grid-template-columns: repeat(2, 1fr); }
+      .trust-item { min-height: 68px; justify-content: flex-start; border-bottom: 1px solid var(--line); }
+      .trust-item:nth-child(2) { border-right: 0; }
+      .trust-item:nth-child(3), .trust-item:nth-child(4) { border-bottom: 0; }
+      section { padding: 64px 0; }
+      .class-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .class-link { min-height: 126px; border-bottom: 1px solid var(--line); }
+      .class-link:nth-child(2n) { border-right: 0; }
+      .class-link:last-child { border-bottom: 0; }
+      .subject-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .about-grid { grid-template-columns: 1fr; }
+      .enquiry-panel { min-height: 230px; }
+      .catalogue-tools { align-items: flex-start; flex-direction: column; }
+      .searchbox { width: 100%; }
+    }
+    @media (max-width: 420px) {
+      .wrap { width: calc(100% - 32px); }
+      .brand-mark { width: 40px; height: 36px; }
+      .brand-name strong { font-size: 20px; }
+      .brand-name span { font-size: 8px; }
+      .hero { padding-top: 38px; }
+      .hero h1 { font-size: clamp(42px, 11vw, 52px); }
+      .hero-art { min-height: 285px; }
+      .book-stage { height: 285px; padding-inline: 2px; }
+      .hero-book { width: clamp(88px, 27vw, 112px); height: clamp(170px, 48vw, 205px); }
+      .book-cover { padding: 17px 9px 12px 17px; }
+      .cover-title { font-size: 19px; }
+      .cover-top { font-size: 6px; }
+      .cover-sub { font-size: 6px; }
+      .cover-number { font-size: 27px; }
+      .stage-caption { right: 0; font-size: 9px; }
+      .trust-item { padding: 10px 9px; gap: 8px; }
+      .trust-item span:last-child { font-size: 11px; }
+      .class-link { padding: 17px 13px; }
+      .class-link strong { font-size: 18px; }
+      .subject-card { min-height: 155px; padding: 17px 14px; }
+      .book-grid { grid-template-columns: 1fr; }
+      .book-card { padding: 15px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; gap: 12px; }
+    }
+    /* Handles narrow desktop-mode viewports and browser zoom without forcing desktop columns */
+    @media (max-width: 600px), (max-device-width: 600px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .book-grid { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#" aria-label="SS Publication home">
+        <img class="brand-mark" src="logo.svg" alt="">
+        <span class="brand-name"><strong>SS Publication</strong><span>LEARN · PRACTICE · EXCEL</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="nav-links" id="site-navigation" aria-label="Main navigation">
+        <a href="#classes">By class</a>
+        <a href="#subjects">By subject</a>
+        <a href="#books">Our books</a>
+        <a href="#about">About</a>
+        <a class="nav-cta" href="#contact">School enquiries <span aria-hidden="true">&nbsp;↗</span></a>
+      </nav>
+    </div>
+  </header>
 
-/* Colour balance: keep SS blue as the brand anchor, add lively learning colours */
-:root{--blue:#0752a5;--navy:#092b60;--sky:#eaf4ff;--ink:#122b50;--muted:#62758f;--line:#e8e3da;--white:#fff}
-body{background:#fffdf9}
-.hero{background:radial-gradient(ellipse at 78% 36%,#d8f3ec 0%,#eaf3ff 26%,#fff1e5 56%,#fffdf9 82%)}
-.hero:after{background:linear-gradient(145deg,#0c62b8 0%,#0752a5 58%,#5c45a6 100%);opacity:.88}
-.tag{background:#fff0dc;color:#a44b12;border-color:#ffd4a6}.tag i{background:#f18a20}
-.hero h1 span{color:#f18a20}.strap b{color:#f18a20}
-.trust{border-color:#e8e3da}.trustitem:nth-child(1) .trusticon{color:#1670ce}.trustitem:nth-child(2) .trusticon{color:#199a75}.trustitem:nth-child(3) .trusticon{color:#f18a20}.trustitem:nth-child(4) .trusticon{color:#7356b7}.trustitem:nth-child(5) .trusticon{color:#e35d76}
-.kicker{color:#e06a32}
-.level:nth-child(1){background:linear-gradient(145deg,#fff2e2,#fff)}.level:nth-child(1) .arrow{background:#ffe3c5;color:#b95b1c}
-.level:nth-child(2){background:linear-gradient(145deg,#eaf4ff,#fff)}.level:nth-child(2) .arrow{background:#d8eaff;color:#1269c4}
-.level:nth-child(3){background:linear-gradient(145deg,#e7f8ef,#fff)}.level:nth-child(3) .arrow{background:#d2f0e0;color:#16845e}
-.level:nth-child(4){background:linear-gradient(145deg,#f2eaff,#fff)}.level:nth-child(4) .arrow{background:#e7d9ff;color:#7356b7}
-.level:nth-child(5){background:linear-gradient(145deg,#fff0f2,#fff)}.level:nth-child(5) .arrow{background:#ffe0e6;color:#c04460}
-.subjectsection{background:linear-gradient(180deg,#fff8ef 0%,#fffdf9 65%,#fff 100%)}
-.subject:nth-child(1) .subjecticon{background:#ffe8d3;color:#c65d10}.subject:nth-child(2) .subjecticon{background:#dcecff;color:#1269c4}.subject:nth-child(3) .subjecticon{background:#d9f4e8;color:#16845e}.subject:nth-child(4) .subjecticon{background:#e9e0ff;color:#7356b7}.subject:nth-child(5) .subjecticon{background:#fff2c9;color:#a36a00}.subject:nth-child(6) .subjecticon{background:#ffe1e8;color:#c04460}.subject:nth-child(7) .subjecticon{background:#dff4f5;color:#167b83}.subject:nth-child(8) .subjecticon{background:#e9edf4;color:#536b8b}
-.bookcard:nth-child(1) .cover{background:linear-gradient(145deg,#f18a20,#c65d10)}.bookcard:nth-child(2) .cover{background:linear-gradient(145deg,#1c73c9,#0a2e64)}.bookcard:nth-child(3) .cover{background:linear-gradient(145deg,#199a75,#087054)}.bookcard:nth-child(4) .cover{background:linear-gradient(145deg,#7356b7,#45317f)}.bookcard:nth-child(5) .cover{background:linear-gradient(145deg,#e35d76,#a92f51)}.bookcard:nth-child(6) .cover{background:linear-gradient(145deg,#e4a900,#a36a00)}
-.enquiry{background:linear-gradient(120deg,#0752a5 0%,#1269c4 60%,#167b83 100%)}
-footer{background:linear-gradient(110deg,#081f43,#103c6e 70%,#294d70)}
-@media(max-width:560px){.hero{background:radial-gradient(ellipse at 75% 25%,#d8f3ec 0%,#eaf3ff 30%,#fff1e5 65%,#fffdf9 100%)}}
-/* Fresh, colourful editorial palette: blue stays the SS brand, not the whole page */
-:root{--blue:#0752a5;--navy:#092b60;--sky:#eaf4ff;--ink:#122b50;--muted:#62758f;--line:#e7e1d8}
-body{background:#fffaf3}
-.hero{background:radial-gradient(ellipse at 75% 32%,#bff1df 0%,#dceeff 23%,#ffe0bd 49%,#fffaf3 78%)}
-.hero:after{background:linear-gradient(145deg,#0752a5 0%,#5d43a7 48%,#e66d47 100%);opacity:.92}
-.hero:before{color:#e66d470d}
-.tag{background:#fff0d9;color:#a74b18;border-color:#ffd3a0}.tag i{background:#e66d47}
-.hero h1 span,.strap b{color:#e66d47}
-.floating{border-color:#bfe8dc}.floating:before{content:'✦';color:#e66d47;margin-right:8px}
-.trust{border-color:#e9dfd2;background:#fffdf9}.trustitem:nth-child(1) .trusticon{color:#1670ce}.trustitem:nth-child(2) .trusticon{color:#199a75}.trustitem:nth-child(3) .trusticon{color:#e66d47}.trustitem:nth-child(4) .trusticon{color:#7356b7}.trustitem:nth-child(5) .trusticon{color:#d64f78}
-.kicker{color:#d85e32}
-.levels .level{border-color:#e9dfd2}.level:nth-child(1){background:linear-gradient(145deg,#ffe8d0,#fffdf9)}.level:nth-child(1) .arrow{background:#ffd5ad;color:#a74b18}.level:nth-child(2){background:linear-gradient(145deg,#dceeff,#fffdf9)}.level:nth-child(2) .arrow{background:#c9e2ff;color:#1269c4}.level:nth-child(3){background:linear-gradient(145deg,#d8f5e8,#fffdf9)}.level:nth-child(3) .arrow{background:#bcebd5;color:#16845e}.level:nth-child(4){background:linear-gradient(145deg,#e9ddff,#fffdf9)}.level:nth-child(4) .arrow{background:#d7c5ff;color:#7356b7}.level:nth-child(5){background:linear-gradient(145deg,#ffe0e8,#fffdf9)}.level:nth-child(5) .arrow{background:#ffc8d5;color:#c04460}
-.subjectsection{background:linear-gradient(180deg,#fff0df 0%,#fff8ef 35%,#f2eaff 100%)}
-.subject{background:#fffdf9;border-color:#eadfce}.subject:nth-child(odd){transform:translateY(-2px)}
-.subject:nth-child(1) .subjecticon{background:#ffe0c2;color:#bd581b}.subject:nth-child(2) .subjecticon{background:#d5e9ff;color:#1269c4}.subject:nth-child(3) .subjecticon{background:#c9f0dc;color:#16845e}.subject:nth-child(4) .subjecticon{background:#e0d4ff;color:#7356b7}.subject:nth-child(5) .subjecticon{background:#ffedb5;color:#a36a00}.subject:nth-child(6) .subjecticon{background:#ffd8e2;color:#c04460}.subject:nth-child(7) .subjecticon{background:#c9eff0;color:#167b83}.subject:nth-child(8) .subjecticon{background:#e5e9f0;color:#536b8b}
-.bookcard{background:#fffdf9;border-color:#eadfce}.bookcard:nth-child(1) .cover{background:linear-gradient(145deg,#f18a20,#c65d10)}.bookcard:nth-child(2) .cover{background:linear-gradient(145deg,#1c73c9,#0a2e64)}.bookcard:nth-child(3) .cover{background:linear-gradient(145deg,#199a75,#087054)}.bookcard:nth-child(4) .cover{background:linear-gradient(145deg,#7356b7,#45317f)}.bookcard:nth-child(5) .cover{background:linear-gradient(145deg,#e35d76,#a92f51)}.bookcard:nth-child(6) .cover{background:linear-gradient(145deg,#e4a900,#a36a00)}
-.enquiry{background:linear-gradient(120deg,#0752a5 0%,#167b83 48%,#7356b7 100%)}
-footer{background:linear-gradient(110deg,#092b60 0%,#45317f 55%,#167b83 100%)}
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">An educational publishing house</p>
+          <h1 id="hero-title">Books that make learning <em>matter</em></h1>
+          <p class="hero-lede">Explore the SS Publication catalogue across classes and subjects, from early learning to senior school</p>
+          <div class="hero-actions">
+            <a class="button" href="#books">Explore the books <span aria-hidden="true">&nbsp;→</span></a>
+            <a class="button secondary" href="#classes">Browse by class</a>
+          </div>
+          <p class="hero-note">Learning resources for Nursery to Class 12</p>
+        </div>
+        <div class="hero-art" aria-label="A collection of colourful educational books">
+          <div class="book-stage">
+            <div class="stage-backdrop"></div>
+            <div class="stage-light"></div>
+            <div class="book-row">
+              <div class="hero-book"><div class="book-cover cover-blue"><span class="cover-top">SS Publication · Learning series</span><span class="cover-title">English<br>Reader<span class="cover-sub">Read · Understand · Express</span></span><span class="cover-number">01</span><span class="cover-ornament"></span></div></div>
+              <div class="hero-book"><div class="book-cover cover-terracotta"><span class="cover-top">SS Publication · Practice series</span><span class="cover-title">Mathematics<span class="cover-sub">Think · Solve · Discover</span></span><span class="cover-number">02</span><span class="cover-ornament"></span></div></div>
+              <div class="hero-book"><div class="book-cover cover-green"><span class="cover-top">SS Publication · Discovery series</span><span class="cover-title">Science<br>Explorer<span class="cover-sub">Observe · Question · Explore</span></span><span class="cover-number">03</span><span class="cover-ornament"></span></div></div>
+            </div>
+            <span class="stage-caption">A world of ideas, bound in books</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
-/* Improve contrast for small section-label text against cream and pastel backgrounds */
-.kicker{color:#963d18;text-shadow:none}
-#classes .kicker{color:#963d18}
-.subjectsection .kicker{color:#963d18}
+    <div class="trust-strip" aria-label="Catalogue coverage">
+      <div class="wrap" style="display:contents">
+        <div class="trust-item"><span class="trust-mark">01</span><span>Nursery to<br>Class 12</span></div>
+        <div class="trust-item"><span class="trust-mark">Aa</span><span>Books across<br>school subjects</span></div>
+        <div class="trust-item"><span class="trust-mark">∑</span><span>Readers and<br>practice books</span></div>
+        <div class="trust-item"><span class="trust-mark">SS</span><span>School book<br>enquiries</span></div>
+      </div>
+    </div>
 
+    <section id="classes">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Find the right level</p>
+          <h2 class="section-title">A book for every stage</h2>
+          <p class="section-desc">Choose a class group to explore the catalogue by learning stage</p>
+        </div>
+        <div class="class-grid">
+          <a class="class-link" href="#books" data-filter="Nursery"><span class="class-index">01</span><span><strong>Nursery – KG</strong><small>Early learning</small></span><span class="class-arrow">↗</span></a>
+          <a class="class-link" href="#books" data-filter="Class 1"><span class="class-index">02</span><span><strong>Classes 1 – 5</strong><small>Primary school</small></span><span class="class-arrow">↗</span></a>
+          <a class="class-link" href="#books" data-filter="Class 6"><span class="class-index">03</span><span><strong>Classes 6 – 8</strong><small>Middle school</small></span><span class="class-arrow">↗</span></a>
+          <a class="class-link" href="#books" data-filter="Class 9"><span class="class-index">04</span><span><strong>Classes 9 – 10</strong><small>Secondary school</small></span><span class="class-arrow">↗</span></a>
+          <a class="class-link" href="#books" data-filter="Class 11"><span class="class-index">05</span><span><strong>Classes 11 – 12</strong><small>Senior secondary</small></span><span class="class-arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
 
-/* Hero CTA buttons: stronger contrast and better visual anchoring */
-.hero .actions{margin-top:26px;align-items:center;gap:14px}
-.hero .actions .pill{background:#e66d47;color:#fff;border:1px solid #c9512c;box-shadow:0 9px 22px #b94f2d30}
-.hero .actions .pill:hover{background:#c9512c}
-.hero .actions .pill.outline{background:#fff8ef;color:#45317f;border:1.5px solid #7356b7;box-shadow:0 8px 20px #45317f12}
-.hero .actions .pill.outline:hover{background:#eee5ff}
-@media(max-width:560px){
-.hero-grid>div:first-child{display:contents}
-.hero-grid .tag{order:1;align-self:flex-start}
-.hero-grid h1{order:2;margin-top:16px}
-.hero-grid .strap{order:3}
-.hero-grid .hero-art{order:4;width:100%;min-height:250px;margin:0}
-.hero-grid .actions{order:5;justify-content:center;width:100%;margin:5px 0 0;gap:10px}
-.hero-grid .actions .pill{padding:13px 16px;font-size:13px}
-}
+    <section class="subject-section" id="subjects">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Explore by subject</p>
+          <h2 class="section-title">Knowledge has many paths</h2>
+          <p class="section-desc">Browse educational resources by subject and learning area</p>
+        </div>
+        <div class="subject-grid">
+          <a class="subject-card" href="#books" data-filter="English"><span class="subject-symbol">Aa</span><h3>English & Languages</h3><p>Readers, grammar and language practice</p></a>
+          <a class="subject-card" href="#books" data-filter="Mathematics"><span class="subject-symbol">∑</span><h3>Mathematics</h3><p>Concepts, exercises and problem solving</p></a>
+          <a class="subject-card" href="#books" data-filter="Science"><span class="subject-symbol">✳</span><h3>Science</h3><p>Scientific concepts and discovery</p></a>
+          <a class="subject-card" href="#books" data-filter="Computer"><span class="subject-symbol">⌘</span><h3>Computer Studies</h3><p>Digital literacy and computer learning</p></a>
+          <a class="subject-card" href="#books" data-filter="GK"><span class="subject-symbol">◎</span><h3>General Knowledge</h3><p>Knowledge building and awareness</p></a>
+          <a class="subject-card" href="#books" data-filter="Hindi"><span class="subject-symbol">अ</span><h3>Hindi</h3><p>Readers and language resources</p></a>
+          <a class="subject-card" href="#books" data-filter="Social Studies"><span class="subject-symbol">⌖</span><h3>Social Studies</h3><p>History, geography and civics</p></a>
+          <a class="subject-card" href="#books" data-filter="Workbook"><span class="subject-symbol">✎</span><h3>Workbooks & Practice</h3><p>Activities, revision and skill practice</p></a>
+        </div>
+      </div>
+    </section>
 
-/* Center and enlarge the remaining Search Books CTA beneath the tagline */
-.hero .actions{justify-content:center;margin-top:24px}
-.hero .actions .pill.outline{font-size:17px;padding:18px 34px;min-width:210px;justify-content:center;border-radius:50px}
-@media(max-width:560px){.hero .actions{justify-content:center}.hero .actions .pill.outline{font-size:16px;padding:16px 30px;min-width:205px}}
+    <section class="catalogue-section" id="books">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">The SS Publication catalogue</p>
+          <h2 class="section-title">Explore our books</h2>
+          <p class="section-desc" id="catalogueText">Search by title, class or subject to find a book in the catalogue</p>
+        </div>
+        <div class="catalogue-tools">
+          <form class="searchbox" id="searchForm" role="search">
+            <input id="searchInput" type="search" placeholder="Search title, class or subject" aria-label="Search books">
+            <button type="submit">Search</button>
+          </form>
+          <p class="result-count" id="resultCount" aria-live="polite">6 catalogue examples</p>
+        </div>
+        <div class="book-grid" id="catalogue">
+          <article class="book-card" data-title="English Reader Primary English Class 1">
+            <div class="mini-cover" style="--cover:#174f91"><small>SS Publication</small><strong>English<br>Reader</strong></div>
+            <div class="book-info"><span class="sample-label">Sample listing</span><h3>English Reader</h3><p>Primary · English · Class 1</p><a href="#contact" data-book="English Reader">Enquire about this book ↗</a></div>
+          </article>
+          <article class="book-card" data-title="Mathematics Practice Primary Maths Class 2">
+            <div class="mini-cover" style="--cover:#bd5e3c"><small>SS Publication</small><strong>Mathematics</strong></div>
+            <div class="book-info"><span class="sample-label">Sample listing</span><h3>Mathematics Practice</h3><p>Primary · Mathematics · Class 2</p><a href="#contact" data-book="Mathematics Practice">Enquire about this book ↗</a></div>
+          </article>
+          <article class="book-card" data-title="Science Explorer Middle Science Class 6">
+            <div class="mini-cover" style="--cover:#477e68"><small>SS Publication</small><strong>Science<br>Explorer</strong></div>
+            <div class="book-info"><span class="sample-label">Sample listing</span><h3>Science Explorer</h3><p>Middle school · Science · Class 6</p><a href="#contact" data-book="Science Explorer">Enquire about this book ↗</a></div>
+          </article>
+          <article class="book-card" data-title="Computer Studies Computer Class 3">
+            <div class="mini-cover" style="--cover:#536b83"><small>SS Publication</small><strong>Computer<br>Studies</strong></div>
+            <div class="book-info"><span class="sample-label">Sample listing</span><h3>Computer Studies</h3><p>Primary & middle · Class 3</p><a href="#contact" data-book="Computer Studies">Enquire about this book ↗</a></div>
+          </article>
+          <article class="book-card" data-title="Grammar Composition English Class 4">
+            <div class="mini-cover" style="--cover:#9b7049"><small>SS Publication</small><strong>Grammar</strong></div>
+            <div class="book-info"><span class="sample-label">Sample listing</span><h3>Grammar & Composition</h3><p>Primary · English · Class 4</p><a href="#contact" data-book="Grammar & Composition">Enquire about this book ↗</a></div>
+          </article>
+          <article class="book-card" data-title="General Knowledge GK Class 5">
+            <div class="mini-cover" style="--cover:#8a5c79"><small>SS Publication</small><strong>General<br>Knowledge</strong></div>
+            <div class="book-info"><span class="sample-label">Sample listing</span><h3>General Knowledge</h3><p>School series · Class 5</p><a href="#contact" data-book="General Knowledge">Enquire about this book ↗</a></div>
+          </article>
+        </div>
+        <div class="empty-state" id="emptyState">No matching books found. Try another title, class or subject</div>
+        <p class="catalogue-footnote">The titles shown are sample catalogue entries. They will be replaced with the verified SS Publication book list and actual cover artwork</p>
+      </div>
+    </section>
 
-/* Align Search Books with the hero copy, directly beneath Learn • Practice • Excel */
-.hero .actions{justify-content:flex-start;margin-top:22px}
-.hero .actions .pill.outline{font-size:17px;padding:18px 34px;min-width:210px;justify-content:center;border-radius:50px}
-@media(max-width:560px){.hero .actions{justify-content:flex-start;width:auto}.hero .actions .pill.outline{font-size:16px;padding:16px 30px;min-width:205px}}
+    <section id="about">
+      <div class="wrap about-grid">
+        <div class="about-copy">
+          <p class="section-kicker">About SS Publication</p>
+          <h2 class="section-title">Publishing for the classroom</h2>
+          <p>SS Publication brings together educational books and learning resources for school students. This catalogue is designed to help schools explore titles by class and subject and make book availability enquiries</p>
+          <p>For school-wise book lists, class requirements and supply enquiries, use the school enquiry section</p>
+        </div>
+        <div class="enquiry-panel" id="contact">
+          <div>
+            <p class="section-kicker">For schools</p>
+            <h3>Planning your next academic session?</h3>
+            <p>Share your class-wise requirements and book list enquiries with the SS Publication team</p>
+          </div>
+          <a class="button" href="#books">Browse the catalogue <span aria-hidden="true">&nbsp;→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-/* Make the hero book stack feel like real printed textbooks: perspective, spines, paper edges and cover details */
-.hero-art{perspective:1100px}
-.bookpile{transform:rotate(-7deg) rotateY(-12deg);filter:drop-shadow(0 30px 22px #092b6040);width:min(490px,100%)}
-.book{height:124px;border-radius:5px 13px 13px 5px;padding:22px 38px 22px 48px;overflow:hidden;box-shadow:inset 0 2px 1px #ffffff55,inset 0 -9px 0 #00000020,inset 15px 0 0 #ffffff18,0 8px 0 #00000018;transform:rotateX(2deg);text-shadow:0 2px 3px #00000025}
-.book:before{content:'';position:absolute;left:0;top:0;bottom:0;width:33px;background:linear-gradient(90deg,#00000030,#ffffff16 40%,#00000012);border-right:1px solid #ffffff30;z-index:2}
-.book:after{right:0;top:8px;bottom:8px;width:18%;background:repeating-linear-gradient(0deg,#fffdf7 0 2px,#d7dce3 2px 3px);box-shadow:inset 5px 0 7px #00000012;border-left:1px solid #ffffff70}
-.book span{font-size:27px;line-height:1.05;max-width:70%;text-shadow:0 2px 5px #0003}
-.book small{font-size:9px;letter-spacing:.16em;line-height:1.4}
-.book:nth-child(1){background:linear-gradient(115deg,#06417f 0%,#0c60bd 55%,#247fd0 100%);border-top:3px solid #7db9ed}
-.book:nth-child(2){background:linear-gradient(115deg,#9c4310 0%,#d66c18 55%,#f39b3e 100%);border-top:3px solid #ffc17e}
-.book:nth-child(3){background:linear-gradient(115deg,#075b45 0%,#138b69 55%,#35b18b 100%);border-top:3px solid #8ee0bf}
-.book:nth-child(4){background:linear-gradient(115deg,#352564 0%,#6046a2 55%,#9075cf 100%);border-top:3px solid #c2aaff}
-@media(max-width:560px){.bookpile{transform:rotate(-6deg) rotateY(-8deg)}.book{height:80px;padding:14px 25px 14px 35px}.book:before{width:24px}.book span{font-size:20px}.book small{font-size:7px}}
+  <footer>
+    <div class="wrap footer-inner">
+      <div><div class="footer-brand">SS Publication</div><p class="footer-note">Educational books for schools</p></div>
+      <p class="footer-note">A school catalogue by SS Publication</p>
+      <a class="footer-link" href="#books">Back to the books ↑</a>
+    </div>
+  </footer>
 
+  <script>
+    const form = document.getElementById('searchForm');
+    const input = document.getElementById('searchInput');
+    const cards = [...document.querySelectorAll('#catalogue .book-card')];
+    const catalogueText = document.getElementById('catalogueText');
+    const resultCount = document.getElementById('resultCount');
+    const emptyState = document.getElementById('emptyState');
 
-/* Give the visible paper block its own 3D side face, not a flat striped edge */
-.book{overflow:visible;isolation:isolate}
-.book:after{content:'';position:absolute;right:-1px;top:5px;bottom:5px;width:23%;z-index:1;border:0;border-left:2px solid #c4ceda;border-radius:0 8px 8px 0;clip-path:polygon(0 0,100% 7%,100% 93%,0 100%);background:linear-gradient(90deg,#cbd4df 0%,#fdfcf8 12%,#f4f2eb 72%,#d8dce2 100%);box-shadow:inset 5px 0 8px #152c4818,inset -3px 0 4px #152c4810;transform:perspective(350px) rotateY(-9deg);transform-origin:right center}
-.book:after{background-image:repeating-linear-gradient(0deg,#fdfcf8 0 3px,#e1e4e8 3px 3.7px),linear-gradient(90deg,#cbd4df,#fffdf8 15%,#e1e4e8 100%)}
-.book:after{border-right:2px solid #c4ceda;box-shadow:inset 5px 0 8px #152c4818,inset -4px 0 6px #152c4820,2px 0 2px #152c4812}
-@media(max-width:560px){.book:after{width:22%;right:-1px;top:4px;bottom:4px}}
+    function filterBooks(query, shouldScroll = false) {
+      const term = query.toLowerCase().trim();
+      let visible = 0;
+      cards.forEach((card) => {
+        const matches = !term || card.dataset.title.toLowerCase().includes(term);
+        card.hidden = !matches;
+        if (matches) visible += 1;
+      });
+      resultCount.textContent = visible + (visible === 1 ? ' catalogue example' : ' catalogue examples');
+      emptyState.style.display = visible ? 'none' : 'block';
+      catalogueText.textContent = term
+        ? (visible ? 'Showing catalogue examples matching “' + query.trim() + '”' : 'No catalogue examples match “' + query.trim() + '”')
+        : 'Search by title, class or subject to find a book in the catalogue';
+      if (shouldScroll) document.getElementById('books').scrollIntoView({ behavior: 'smooth' });
+    }
 
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      filterBooks(input.value);
+    });
 
-/* Final hero refinement: short brand headline, clear left alignment, cover-only book mockups */
-.hero h1{font-size:clamp(42px,5.2vw,68px);max-width:470px;position:relative;z-index:2;letter-spacing:-.06em}
-.hero-grid{grid-template-columns: .92fr 1.08fr;gap:22px}
-.hero-art{align-items:flex-end;justify-content:flex-end;padding:34px 0 0;min-height:420px}
-.bookpile{width:min(490px,100%);transform:translate(12px,28px) rotate(-5deg) rotateY(-12deg)}
-.book{overflow:hidden!important;border-radius:7px 15px 15px 7px;position:relative}
-.book:after{display:none!important}
-.book:before{width:28px!important;background:linear-gradient(90deg,#00000038,#ffffff20 42%,#00000012)!important;border-right:1px solid #ffffff35}
-.book{box-shadow:inset 0 2px 1px #ffffff60,inset 0 -8px 0 #00000020,0 9px 0 #00000020,0 15px 18px #092b6025}
-.book span{max-width:82%;font-size:26px}
-.book:nth-child(1){border-top:3px solid #83c5f7;border-bottom:5px solid #06366b}
-.book:nth-child(2){border-top:3px solid #ffc17e;border-bottom:5px solid #9a4611}
-.book:nth-child(3){border-top:3px solid #8ee0bf;border-bottom:5px solid #07583f}
-.book:nth-child(4){border-top:3px solid #c2aaff;border-bottom:5px solid #352564}
-.floating{right:4px;bottom:0}
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:8px}.hero h1{font-size:clamp(40px,8vw,62px);max-width:100%}.hero-art{min-height:300px;justify-content:flex-end;padding-top:15px}.bookpile{width:min(470px,96%);transform:translate(10px,22px) rotate(-5deg) rotateY(-8deg)}}
-@media(max-width:560px){.hero h1{font-size:clamp(37px,10vw,48px);letter-spacing:-.055em}.hero-art{min-height:255px;margin-top:5px;padding:0;justify-content:flex-end}.bookpile{width:95%;transform:translate(8px,18px) rotate(-5deg)}.book{height:76px;padding:13px 22px 13px 32px}.book:before{width:22px!important}.book span{font-size:19px;max-width:85%}.floating{right:0;bottom:-4px}}
+    document.querySelectorAll('[data-filter]').forEach((link) => {
+      link.addEventListener('click', () => {
+        input.value = link.dataset.filter;
+        filterBooks(link.dataset.filter, true);
+      });
+    });
 
-/* Hero art direction refresh: move the book display to the left, away from the purple corner, and make it feel like a premium editorial cover showcase */
-.hero-grid{grid-template-columns:1.08fr .92fr;gap:clamp(28px,5vw,68px)}
-.hero-grid>div:first-child{order:2;position:relative;z-index:3;padding:12px 0 20px}
-.hero-art{order:1;min-height:470px;justify-content:center;align-items:center;padding:0;overflow:visible}
-.bookpile{width:min(430px,100%);height:360px;transform:none;filter:none;position:relative;perspective:1200px}
-.book{position:absolute!important;width:270px!important;height:350px!important;margin:0!important;padding:34px 26px!important;border-radius:12px 18px 18px 12px!important;display:flex;align-items:flex-end!important;box-shadow:inset 0 1px 0 #ffffff70,inset 0 -12px 0 #00000015,0 28px 35px #0a2b5540!important;overflow:hidden!important;transform-origin:bottom center;transition:transform .35s ease,filter .35s ease}
-.book:before{width:18px!important;left:0!important;right:auto!important;border-right:1px solid #ffffff40!important;background:linear-gradient(90deg,#00000040,#ffffff20 65%,#00000008)!important}
-.book:after{display:none!important}
-.book span{max-width:100%!important;font-size:25px!important;line-height:1.12!important;letter-spacing:-.045em!important;text-wrap:balance;text-shadow:0 2px 5px #0003!important}
-.book small{font-size:10px!important;letter-spacing:.13em!important;margin-top:12px!important;line-height:1.5!important}
-.book:nth-child(1){left:22px;top:18px;z-index:1;transform:rotate(-13deg);background:linear-gradient(155deg,#f18a20 0%,#d35d18 62%,#9d3f16 100%);border:1px solid #ffbe79;border-bottom:7px solid #9b4518}
-.book:nth-child(2){left:88px;top:4px;z-index:3;transform:rotate(1deg);background:linear-gradient(155deg,#167fc8 0%,#0752a5 55%,#092b60 100%);border:1px solid #8acbff;border-bottom:7px solid #062b5b}
-.book:nth-child(3){left:132px;top:30px;z-index:2;transform:rotate(12deg);background:linear-gradient(155deg,#27b38b 0%,#118467 60%,#07513f 100%);border:1px solid #9ce8cb;border-bottom:7px solid #07513f}
-.book:nth-child(4){left:92px;top:18px;z-index:4;transform:rotate(5deg) translateY(-9px);background:linear-gradient(155deg,#8667ce 0%,#6046a2 60%,#352564 100%);border:1px solid #d0bcff;border-bottom:7px solid #352564;opacity:.0;pointer-events:none}
-.bookpile:hover .book:nth-child(1){transform:rotate(-17deg) translate(-8px,8px)}
-.bookpile:hover .book:nth-child(2){transform:rotate(0deg) translateY(-12px)}
-.bookpile:hover .book:nth-child(3){transform:rotate(17deg) translate(10px,8px)}
-.hero-art .floating{right:-10px;bottom:12px;max-width:220px;border-radius:16px;background:#fffdf9;color:#092b60;box-shadow:0 14px 35px #092b6030;border:1px solid #d7e9f5}
-.hero-art .floating em{color:#62758f}
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:0}.hero-grid>div:first-child{order:1;padding:0}.hero-art{order:2;min-height:390px;justify-content:center}.bookpile{transform:scale(.92);transform-origin:center}.hero-art .floating{right:2%;bottom:4px}}
-@media(max-width:560px){.hero-art{min-height:285px}.bookpile{width:320px;height:260px;transform:scale(.78);transform-origin:center}.book{width:235px!important;height:300px!important;padding:26px 22px!important}.book span{font-size:22px!important}.book:nth-child(1){left:0;top:0}.book:nth-child(2){left:54px;top:-7px}.book:nth-child(3){left:91px;top:12px}.hero-art .floating{right:0;bottom:-4px;padding:12px 14px;font-size:12px}}
+    document.querySelectorAll('[data-book]').forEach((link) => {
+      link.addEventListener('click', () => {
+        input.value = link.dataset.book;
+      });
+    });
 
-
-/* Replace awkward overlapping slabs with a balanced, premium fan of upright book covers on the RIGHT of the hero copy */
-.hero-grid{grid-template-columns:1.02fr .98fr!important;gap:clamp(20px,4vw,54px)!important}
-.hero-grid>div:first-child{order:1!important;padding:8px 0 22px!important}
-.hero-art{order:2!important;min-height:440px!important;justify-content:center!important;align-items:center!important;padding:0!important;overflow:visible!important}
-.bookpile{width:440px!important;max-width:100%!important;height:350px!important;position:relative!important;transform:none!important;filter:drop-shadow(0 22px 22px #092b6030)!important}
-.book{position:absolute!important;display:flex!important;align-items:flex-end!important;width:220px!important;height:310px!important;margin:0!important;padding:26px 20px 30px!important;border-radius:9px 16px 16px 9px!important;overflow:hidden!important;box-shadow:inset 0 1px 0 #ffffff75,inset 0 -8px 0 #00000022,0 12px 24px #092b6028!important}
-.book:before{content:''!important;display:block!important;position:absolute!important;left:0!important;top:0!important;bottom:0!important;width:16px!important;background:linear-gradient(90deg,#0000003b,#ffffff24 65%,#00000008)!important;border-right:1px solid #ffffff35!important;z-index:2!important}
-.book:after{display:none!important}
-.book span{position:relative!important;z-index:3!important;max-width:100%!important;font-size:23px!important;line-height:1.1!important;letter-spacing:-.045em!important;text-wrap:balance!important;text-shadow:0 2px 5px #0003!important}
-.book small{font-size:9px!important;letter-spacing:.14em!important;line-height:1.5!important;margin-top:12px!important}
-.book:nth-child(1){left:12px!important;top:36px!important;z-index:1!important;transform:rotate(-12deg)!important;background:linear-gradient(155deg,#f7a43b,#d45c1b 68%,#9b3e15)!important;border:1px solid #ffc982!important;border-bottom:7px solid #9b4518!important}
-.book:nth-child(2){left:110px!important;top:4px!important;z-index:3!important;transform:rotate(-1deg)!important;background:linear-gradient(155deg,#278bd2,#0752a5 60%,#092b60)!important;border:1px solid #91d0ff!important;border-bottom:7px solid #062b5b!important}
-.book:nth-child(3){left:220px!important;top:32px!important;z-index:2!important;transform:rotate(11deg)!important;background:linear-gradient(155deg,#34bd95,#118467 60%,#07513f)!important;border:1px solid #9ce8cb!important;border-bottom:7px solid #07513f!important}
-.book:nth-child(4){left:110px!important;top:18px!important;z-index:0!important;transform:rotate(7deg)!important;background:linear-gradient(155deg,#8667ce,#6046a2 60%,#352564)!important;border:1px solid #d0bcff!important;border-bottom:7px solid #352564!important;opacity:.0!important;pointer-events:none!important}
-.bookpile:hover .book:nth-child(1){transform:rotate(-16deg) translate(-7px,8px)!important}
-.bookpile:hover .book:nth-child(2){transform:rotate(0deg) translateY(-10px)!important}
-.bookpile:hover .book:nth-child(3){transform:rotate(15deg) translate(8px,7px)!important}
-.hero-art .floating{right:0!important;bottom:0!important;max-width:205px!important;border-radius:15px!important;background:#fffdf9!important;color:#092b60!important;box-shadow:0 12px 30px #092b6030!important;border:1px solid #d7e9f5!important}
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr!important;gap:5px!important}.hero-grid>div:first-child{order:1!important}.hero-art{order:2!important;min-height:380px!important}.bookpile{transform:scale(.88)!important;transform-origin:center!important}}
-@media(max-width:560px){.hero-art{min-height:275px!important}.bookpile{width:360px!important;height:280px!important;transform:scale(.72)!important;transform-origin:center!important}.book{width:220px!important;height:290px!important;padding:22px 18px 25px!important}.book span{font-size:21px!important}.book:nth-child(1){left:0!important;top:15px!important}.book:nth-child(2){left:72px!important;top:0!important}.book:nth-child(3){left:160px!important;top:12px!important}.hero-art .floating{right:0!important;bottom:-4px!important;padding:11px 13px!important;font-size:12px!important}}
-
-/* Hero redesign: grounded tabletop textbook stack, no floating/fanned upright slabs */
-.hero{background:radial-gradient(ellipse at 78% 40%,#d9e9ff 0%,#e9f5f1 30%,#ffe9d5 60%,#fffaf3 85%)}
-.hero:after{right:-130px;top:-120px;width:430px;height:480px;border-radius:90px;background:linear-gradient(145deg,#5441a0,#7858bd 55%,#e66d47);transform:rotate(34deg);opacity:.88}
-.hero-grid{grid-template-columns:1fr 1fr!important;gap:26px!important}
-.hero-grid>div:first-child{order:1!important}
-.hero-art{order:2!important;min-height:370px!important;display:block!important;position:relative!important;padding:0!important;overflow:visible!important}
-.bookpile{position:absolute!important;left:50%!important;top:50%!important;width:340px!important;height:280px!important;transform:translate(-50%,-42%) rotate(-3deg)!important;filter:drop-shadow(0 30px 22px #092b6040)!important}
-.book{position:absolute!important;width:290px!important;height:175px!important;left:25px!important;top:auto!important;margin:0!important;padding:24px 28px!important;display:flex!important;align-items:flex-end!important;border-radius:8px 12px 14px 8px!important;overflow:hidden!important;box-shadow:inset 0 2px 0 #ffffff70,inset 0 -8px 0 #00000020,0 10px 0 #00000018!important}
-.book:before{width:18px!important;background:linear-gradient(90deg,#00000038,#ffffff25 55%,#00000010)!important}
-.book:after{display:none!important}
-.book span{font-size:23px!important;max-width:100%!important;line-height:1.1!important}
-.book small{font-size:9px!important;letter-spacing:.14em!important;margin-top:10px!important}
-.book:nth-child(1){top:86px!important;left:45px!important;z-index:1!important;transform:rotate(7deg)!important;background:linear-gradient(120deg,#e66d47,#c84b27)!important;border:1px solid #ffb28c!important;border-bottom:8px solid #92391f!important}
-.book:nth-child(2){top:45px!important;left:10px!important;z-index:2!important;transform:rotate(-5deg)!important;background:linear-gradient(120deg,#167fc8,#0752a5 65%,#092b60)!important;border:1px solid #91d0ff!important;border-bottom:8px solid #062b5b!important}
-.book:nth-child(3){top:5px!important;left:35px!important;z-index:3!important;transform:rotate(2deg)!important;background:linear-gradient(120deg,#29b38b,#118467 65%,#07513f)!important;border:1px solid #9ce8cb!important;border-bottom:8px solid #07513f!important}
-.book:nth-child(4){display:none!important}
-.bookpile:after{content:"";position:absolute;left:0;right:-8px;bottom:-8px;height:24px;background:linear-gradient(90deg,#d9e0e8,#fffdf8 12%,#e7e9ed 85%,#b8c2d0);border-radius:2px 5px 9px 2px;transform:skewX(-8deg);z-index:0;box-shadow:0 9px 12px #092b6020}
-.hero-art .floating{right:4px!important;bottom:0!important;z-index:5!important}
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr!important;gap:0!important}.hero-art{min-height:330px!important;margin-top:12px!important}.bookpile{transform:translate(-50%,-42%) scale(.92) rotate(-3deg)!important}}
-@media(max-width:560px){.hero-art{min-height:285px!important;margin-top:0!important}.bookpile{width:310px!important;height:245px!important;transform:translate(-50%,-43%) scale(.82) rotate(-3deg)!important}.book{width:260px!important;height:150px!important;padding:20px 22px!important}.book span{font-size:20px!important}.book:nth-child(1){top:75px!important;left:40px!important}.book:nth-child(2){top:38px!important;left:8px!important}.book:nth-child(3){top:0!important;left:30px!important}.hero-art .floating{right:0!important;bottom:-4px!important;padding:11px 13px!important;font-size:12px!important}}
-
-/* Clean hero art: remove floating fake stack; display a compact, grounded cover showcase */
-.hero-art{min-height:260px!important;display:flex!important;align-items:flex-end!important;justify-content:center!important;padding:18px 8px 12px!important;overflow:visible!important}
-.bookpile{position:relative!important;left:auto!important;top:auto!important;width:min(390px,100%)!important;height:190px!important;display:flex!important;align-items:flex-end!important;justify-content:center!important;gap:12px!important;transform:none!important;filter:none!important;perspective:none!important;padding:0 0 12px!important}
-.book{position:relative!important;left:auto!important;top:auto!important;width:31%!important;height:165px!important;flex:0 1 31%!important;margin:0!important;padding:18px 12px 18px 17px!important;display:flex!important;align-items:flex-end!important;border-radius:5px 10px 10px 5px!important;overflow:hidden!important;transform:none!important;opacity:1!important;box-shadow:inset 0 1px 0 #ffffff70,inset 0 -5px 0 #00000018,0 8px 12px #092b6020!important;transition:none!important}
-.book:before{left:0!important;right:auto!important;top:0!important;bottom:0!important;width:9px!important;background:linear-gradient(90deg,#00000030,#ffffff20 65%,#00000008)!important;border-right:1px solid #ffffff35!important}
-.book:after{display:none!important}
-.book span{max-width:100%!important;font-size:clamp(12px,2vw,17px)!important;line-height:1.15!important;letter-spacing:-.03em!important}
-.book small{font-size:7px!important;letter-spacing:.09em!important;line-height:1.4!important;margin-top:8px!important}
-.book:nth-child(1){order:1!important;background:linear-gradient(145deg,#f18a20,#c65d10)!important;border:1px solid #ffc982!important;border-bottom:5px solid #9b4518!important;transform:rotate(-2deg)!important}
-.book:nth-child(2){order:2!important;background:linear-gradient(145deg,#167fc8,#0752a5 60%,#092b60)!important;border:1px solid #91d0ff!important;border-bottom:5px solid #062b5b!important;transform:translateY(-10px)!important}
-.book:nth-child(3){order:3!important;background:linear-gradient(145deg,#27b38b,#118467 60%,#07513f)!important;border:1px solid #9ce8cb!important;border-bottom:5px solid #07513f!important;transform:rotate(2deg)!important}
-.book:nth-child(4){display:none!important}
-.bookpile:after{content:"";position:absolute;left:3%;right:3%;bottom:0;height:9px;border-radius:6px;background:linear-gradient(90deg,#b9c5d3,#f9f7f0 18%,#d7dee7 85%,#aab7c8);box-shadow:0 5px 8px #092b6020;z-index:0}
-.hero-art .floating{display:none!important}
-@media(max-width:900px){.hero-art{min-height:220px!important;margin:0!important;padding:10px 8px 12px!important}.bookpile{transform:none!important;width:min(390px,100%)!important;height:180px!important}}
-@media(max-width:560px){.hero-art{min-height:190px!important;margin:0!important;padding:8px 0 12px!important}.bookpile{width:100%!important;max-width:340px!important;height:160px!important;gap:8px!important}.book{height:140px!important;padding:14px 8px 14px 13px!important;width:31%!important;flex-basis:31%!important}.book span{font-size:12px!important}.book small{font-size:6px!important}.book:nth-child(2){transform:translateY(-7px)!important}}
-
-/* Hero mobile cleanup: one large designed cover, no tiny floating cover cluster */
-.hero{padding-bottom:30px!important}
-.hero-grid{align-items:center!important}
-.hero-art{min-height:360px!important;display:flex!important;justify-content:center!important;align-items:center!important;padding:22px 0 30px!important}
-.bookpile{width:290px!important;height:330px!important;position:relative!important;transform:none!important;filter:drop-shadow(0 22px 24px #092b6030)!important;display:block!important}
-.book{display:none!important}
-.book:nth-child(1){display:flex!important;position:absolute!important;left:0!important;top:0!important;width:260px!important;height:310px!important;margin:0!important;padding:32px 25px!important;align-items:flex-end!important;border-radius:7px 13px 13px 7px!important;background:linear-gradient(145deg,#167fc8 0%,#0752a5 52%,#092b60 100%)!important;border:1px solid #82caff!important;border-bottom:10px solid #062b5b!important;box-shadow:inset 0 2px 0 #ffffff60,inset 12px 0 0 #ffffff12,0 12px 0 #00000012!important;transform:rotate(-3deg)!important;overflow:hidden!important}
-.book:nth-child(1):before{content:"";position:absolute!important;inset:0 0 0 15px!important;width:auto!important;background:linear-gradient(90deg,#ffffff16,transparent 24%),radial-gradient(circle at 80% 20%,#ffffff22,transparent 35%)!important;border:0!important}
-.book:nth-child(1):after{display:none!important}
-.book:nth-child(1) span{position:relative!important;z-index:2!important;font-size:27px!important;line-height:1.08!important;max-width:100%!important;text-shadow:none!important}
-.book:nth-child(1) small{font-size:10px!important;letter-spacing:.17em!important;margin-top:12px!important;opacity:.85!important}
-.floating{display:none!important}
-.bookpile:after{content:"";position:absolute;left:10px;right:18px;bottom:7px;height:9px;background:linear-gradient(90deg,#c2ccd8,#fff 20%,#d6dee8 90%);border-radius:4px;transform:rotate(-3deg);z-index:-1}
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr!important;gap:8px!important}.hero-art{min-height:340px!important;margin:10px 0 0!important}.bookpile{width:270px!important;height:310px!important}}
-@media(max-width:560px){.hero{padding:42px 0 28px!important}.hero h1{font-size:clamp(40px,10.5vw,52px)!important;letter-spacing:-.06em!important}.hero-art{min-height:300px!important;padding:12px 0 24px!important;margin:0!important}.bookpile{width:240px!important;height:270px!important}.book:nth-child(1){width:220px!important;height:255px!important;padding:25px 20px!important}.book:nth-child(1) span{font-size:23px!important}.book:nth-child(1) small{font-size:8px!important}.trustbar{margin-top:0!important}}
-/* Editorial learning hero illustration; replace all floating book mockups */.hero-art{min-height:430px!important;display:flex!important;align-items:center!important;justify-content:center!important;position:relative!important}.bookpile,.book,.floating{display:none!important}.learning-visual{width:470px;height:390px;max-width:100%;position:relative;isolation:isolate}.visual-orbit{position:absolute;border:1px solid #7fa9c72b;border-radius:50%;z-index:-1}.orbit-a{width:350px;height:350px;left:55px;top:18px}.orbit-b{width:270px;height:270px;left:95px;top:58px;border-style:dashed}.open-book-art{position:absolute;width:300px;height:180px;left:85px;top:130px;filter:drop-shadow(0 22px 18px #173c7025);transform:rotate(-7deg)}.page{position:absolute;top:0;width:148px;height:170px;background:linear-gradient(160deg,#fff,#fffaf2);border:1px solid #e8e4dc;overflow:hidden}.page-left{left:0;border-radius:18px 5px 5px 13px;transform:skewY(3deg)}.page-right{right:0;border-radius:5px 18px 13px 5px;transform:skewY(-3deg);background:linear-gradient(160deg,#fff,#eaf5ff)}.book-spine{position:absolute;left:146px;top:8px;width:8px;height:156px;background:linear-gradient(90deg,#d5dbe5,#fff,#d5dbe5);border-radius:5px}.page-lines{position:absolute;left:22px;right:18px;top:25px;height:55px;background:repeating-linear-gradient(180deg,#a9c6df 0 2px,transparent 2px 12px);opacity:.65}.page-mark{position:absolute;left:22px;bottom:20px;font-size:58px;line-height:1;font-weight:900;letter-spacing:-.08em;color:#1472c3}.page-right .page-mark{color:#e77b35;left:auto;right:23px}.learning-card{position:absolute;width:132px;height:95px;border-radius:17px;padding:15px 16px;color:white;box-shadow:0 14px 26px #173c7020;display:flex;flex-direction:column;justify-content:space-between}.learning-card span{font-size:10px;font-weight:800;letter-spacing:.16em;opacity:.8}.learning-card b{font-size:19px;letter-spacing:-.04em}.learning-card i{position:absolute;right:14px;top:12px;font-size:24px;font-style:normal;opacity:.8}.card-orange{left:15px;top:42px;background:linear-gradient(135deg,#ffad56,#e36c34);transform:rotate(-10deg)}.card-purple{right:6px;top:68px;background:linear-gradient(135deg,#8c71d5,#5b43a5);transform:rotate(9deg)}.card-teal{right:20px;bottom:28px;background:linear-gradient(135deg,#38b99b,#14866c);transform:rotate(7deg)}.visual-caption{position:absolute;left:60px;bottom:5px;display:flex;align-items:center;gap:12px;padding:14px 19px;border:1px solid #ffffffa8;border-radius:17px;background:#ffffffd9;backdrop-filter:blur(8px);box-shadow:0 10px 30px #173c7010}.caption-dot{width:10px;height:10px;border-radius:50%;background:#e66d47;box-shadow:0 0 0 5px #e66d471b}.visual-caption strong{font-size:14px;color:#092b60}.visual-caption small{display:block;font-size:11px;color:#62758f;margin-top:4px}@media(max-width:900px){.hero-art{min-height:360px!important}.learning-visual{transform:scale(.9);transform-origin:center}}@media(max-width:560px){.hero-art{min-height:310px!important;margin-top:6px!important}.learning-visual{width:340px;height:300px;transform:scale(.78);transform-origin:center}.open-book-art{left:25px;top:110px}.orbit-a{left:0;top:0}.orbit-b{left:40px;top:40px}.card-orange{left:-12px;top:25px}.card-purple{right:-10px;top:50px}.card-teal{right:0;bottom:20px}.visual-caption{left:20px;bottom:-2px}}
-/* Tiny requested polish: reveal THINK card and keep the learning illustration high in the hero */
-.learning-card.card-purple{z-index:4!important;right:8px!important;top:38px!important}
-.open-book-art{z-index:2!important}
-.learning-card.card-orange,.learning-card.card-teal{z-index:3!important}
-.visual-caption{z-index:5!important}
-.hero-art{min-height:350px!important}
-@media(max-width:560px){.hero-art{min-height:270px!important;margin-top:-8px!important;padding:0 0 8px!important}.learning-visual{transform:scale(.76) translateY(-22px)!important;transform-origin:center top!important}}
-
-/* Mobile hero order correction: bring the learning illustration to the TOP of the hero */
-@media(max-width:560px){
-.hero-grid .hero-art{order:0!important;min-height:270px!important;margin:0 0 8px!important;padding:0 0 8px!important}
-.hero-grid .tag{order:1!important}
-.hero-grid h1{order:2!important}
-.hero-grid .strap{order:3!important}
-.hero-grid .actions{order:4!important}
-.learning-visual{transform:scale(.76) translateY(0)!important;transform-origin:center top!important}
-}
-
-/* Mobile hero order: illustration first, headline and CTA beneath it */
-@media(max-width:560px){.hero-grid{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:18px!important}.hero-grid>.hero-art{order:-1!important;width:100%!important;min-height:250px!important;margin:0!important}.hero-grid>:not(.hero-art){order:1!important;width:100%!important}.learning-visual{transform:scale(.76) translateY(0)!important;transform-origin:center top!important}.hero{padding-top:28px!important}}
-
-/* Place the learning illustration first in the hero markup; desktop keeps text left/art right, mobile shows art first */
-.hero-grid{display:grid!important;grid-template-columns:1fr 1fr!important;align-items:center!important}
-.hero-grid>.hero-art{grid-column:2!important;grid-row:1!important;order:2!important}
-.hero-grid>div:not(.hero-art){grid-column:1!important;grid-row:1!important;order:1!important}
-@media(max-width:900px){.hero-grid{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:12px!important}.hero-grid>.hero-art{order:0!important;width:100%!important;min-height:285px!important;margin:0!important}.hero-grid>div:not(.hero-art){order:1!important;width:100%!important}}
-
-/* Responsive hero artwork polish: clean neutral space, no purple shape behind illustration */
-.hero{background:linear-gradient(145deg,#fff8ef 0%,#fff1e3 44%,#edf7f1 100%)!important;padding:34px 0 38px!important}
-.hero:before{display:none!important}
-.hero:after{display:none!important}
-.hero-grid{position:relative!important;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:24px!important;align-items:center!important}
-.hero-grid>.hero-art{grid-column:1!important;grid-row:1!important;order:0!important;min-height:350px!important;margin:0!important;overflow:visible!important}
-.hero-grid>div:not(.hero-art){grid-column:2!important;grid-row:1!important;order:1!important;min-width:0!important}
-.learning-visual{width:390px!important;height:330px!important;max-width:100%!important;transform:none!important;transform-origin:center!important}
-.open-book-art{left:60px!important;top:112px!important;width:260px!important;height:155px!important}
-.page{width:128px!important;height:145px!important}
-.book-spine{left:126px!important;height:132px!important}
-.card-orange{left:12px!important;top:26px!important}
-.card-purple{right:0!important;top:36px!important}
-.card-teal{right:8px!important;bottom:20px!important}
-.visual-caption{left:40px!important;bottom:0!important}
-@media(max-width:900px){.hero{padding:24px 0 30px!important}.hero-grid{display:flex!important;flex-direction:column!important;gap:16px!important;align-items:stretch!important}.hero-grid>.hero-art{order:0!important;width:100%!important;min-height:300px!important;height:300px!important;display:flex!important;justify-content:center!important;align-items:center!important}.hero-grid>div:not(.hero-art){order:1!important;width:100%!important}.learning-visual{width:360px!important;height:300px!important;transform:none!important}.open-book-art{left:45px!important;top:100px!important;width:250px!important;height:150px!important}.page{width:123px!important;height:140px!important}.book-spine{left:121px!important;height:128px!important}.card-orange{left:0!important;top:20px!important}.card-purple{right:0!important;top:30px!important}.card-teal{right:4px!important;bottom:12px!important}.visual-caption{left:25px!important;bottom:-2px!important}}
-@media(max-width:560px){.hero{padding:16px 0 26px!important}.hero-grid{gap:12px!important}.hero-grid>.hero-art{min-height:260px!important;height:260px!important}.learning-visual{width:320px!important;height:260px!important;max-width:100%!important}.open-book-art{left:35px!important;top:85px!important;width:225px!important;height:130px!important}.page{width:111px!important;height:122px!important;border-radius:12px 4px 4px 9px!important}.book-spine{left:109px!important;top:5px!important;height:115px!important}.page-lines{left:15px!important;right:12px!important;top:18px!important;height:45px!important}.page-mark{font-size:44px!important;left:15px!important;bottom:12px!important}.page-right .page-mark{right:15px!important}.learning-card{width:105px!important;height:76px!important;padding:11px 12px!important;border-radius:14px!important}.learning-card b{font-size:16px!important}.learning-card i{font-size:19px!important;right:10px!important;top:8px!important}.learning-card span{font-size:8px!important}.card-orange{left:0!important;top:12px!important}.card-purple{right:0!important;top:22px!important}.card-teal{right:0!important;bottom:10px!important}.visual-caption{left:18px!important;bottom:-1px!important;padding:10px 13px!important;gap:9px!important}.visual-caption strong{font-size:12px!important}.visual-caption small{font-size:10px!important}.hero h1{font-size:clamp(38px,10vw,52px)!important;line-height:1.02!important;overflow-wrap:anywhere!important}.nav{gap:10px!important}.logo{min-width:0!important}.logo-copy strong{font-size:16px!important}.logo-copy small{font-size:8px!important;letter-spacing:.1em!important}.nav .pill{flex-shrink:0!important;white-space:nowrap!important;font-size:12px!important;padding:12px 14px!important;max-width:none!important}}
-
-/* Small-screen device override: Chrome "Desktop site" and browser zoom must not force a cramped desktop grid */
-.trustbar{grid-column:1/-1!important;width:100%!important;margin-top:18px!important}
-@media(max-device-width:600px){
-.container{width:min(100% - 28px,560px)!important;margin-inline:auto!important}
-header{position:sticky!important;top:0!important}
-.nav{height:64px!important;gap:8px!important}
-.logo{gap:8px!important;min-width:0!important}
-.logo img{width:40px!important;height:42px!important}
-.logo-copy{padding-left:9px!important;border-left-width:1px!important}
-.logo-copy strong{font-size:16px!important;white-space:nowrap!important}
-.logo-copy small{font-size:8px!important;letter-spacing:.08em!important}
-.navlinks{gap:0!important}
-.navlinks a:not(.pill){display:none!important}
-.navlinks .pill{font-size:11px!important;padding:11px 12px!important;white-space:nowrap!important}
-.hero{padding:18px 0 24px!important;background:linear-gradient(145deg,#fff8ef 0%,#fff1e3 48%,#edf7f1 100%)!important;overflow:hidden!important}
-.hero:before,.hero:after{display:none!important}
-.hero-grid{display:flex!important;flex-direction:column!important;gap:8px!important;align-items:stretch!important}
-.hero-grid>.hero-art{order:0!important;width:100%!important;min-height:255px!important;height:255px!important;margin:0!important;overflow:visible!important}
-.hero-grid>div:not(.hero-art){order:1!important;width:100%!important}
-.learning-visual{width:min(320px,100%)!important;height:255px!important;max-width:100%!important;transform:none!important}
-.open-book-art{left:35px!important;top:85px!important;width:225px!important;height:130px!important}
-.page{width:111px!important;height:122px!important}
-.book-spine{left:109px!important;top:5px!important;height:115px!important}
-.card-orange{left:0!important;top:12px!important}
-.card-purple{right:0!important;top:22px!important}
-.card-teal{right:0!important;bottom:10px!important}
-.visual-caption{left:18px!important;bottom:-1px!important}
-.hero h1{font-size:clamp(38px,10vw,52px)!important;line-height:1.02!important}
-.hero p{font-size:15px!important}
-.trustbar{width:100%!important;margin:16px auto 0!important}
-.trust{grid-template-columns:repeat(2,minmax(0,1fr))!important;padding:10px!important;border-radius:16px!important}
-.trustitem{display:flex!important;justify-content:flex-start!important;padding:8px!important;border:0!important;gap:8px!important}
-.trustitem:nth-child(5){display:none!important}
-.trustitem strong{font-size:11px!important}
-.levels{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
-.level{min-height:76px!important;padding:12px!important}
-.subjectgrid,.catalogue{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
-.subject{padding:15px!important}
-.bookcard{padding:12px!important;gap:10px!important;min-width:0!important}
-.cover{width:54px!important;height:76px!important;font-size:11px!important}
-.bookcard h3{font-size:12px!important}
-.bookcard p,.bookcard a{font-size:10px!important}
-.aboutgrid{grid-template-columns:1fr!important;gap:22px!important}
-.aboutgrid h2{font-size:30px!important}
-.enquiry{padding:24px!important}
-section{padding:42px 0!important}
-.foot{flex-direction:column!important;align-items:flex-start!important}
-}
-</style></head><body>
-<header><div class="container nav"><a class="logo" href="#"><img src="logo.svg" alt="SS logo"><span class="logo-copy"><strong>SS International</strong><small>BOOKS · KNOWLEDGE · GROWTH</small></span></a><nav class="navlinks"><a href="#">Home</a><a href="#books">Our Books⌄</a><a href="#classes">By Class⌄</a><a href="#subjects">By Subject⌄</a><a href="#about">About Us</a><a href="#contact" class="pill">✉ Enquire Now →</a></nav></div></header>
-<main><div class="hero"><div class="container hero-grid"><div class="hero-art"><div class="learning-visual" aria-label="Colorful illustration celebrating learning">
-<div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
-<div class="learning-card card-orange"><span>01</span><b>READ</b><i>✳</i></div><div class="learning-card card-purple"><span>02</span><b>THINK</b><i>◇</i></div><div class="learning-card card-teal"><span>03</span><b>CREATE</b><i>✦</i></div>
-<div class="open-book-art"><div class="page page-left"><div class="page-lines"></div><span class="page-mark">A</span></div><div class="page page-right"><div class="page-lines"></div><span class="page-mark">B</span></div><div class="book-spine"></div></div><div class="visual-caption"><span class="caption-dot"></span><div><strong>Curiosity starts here</strong><small>Learning made colourful</small></div></div></div></div>
-<div><div class="tag"><i>▣</i> SS Publication Book Catalogue</div><h1>SS PUBLICATION</h1><div class="strap">Learn <b>•</b> Practice <b>•</b> Excel</div><div class="actions"><a class="pill outline" href="#search">⌕ Search Books</a></div></div><div class="container trustbar"><div class="trust"><div class="trustitem"><span class="trusticon">▤</span><strong>Complete<br>Book Range</strong></div><div class="trustitem"><span class="trusticon">♧</span><strong>Classes<br>Nursery to 12</strong></div><div class="trustitem"><span class="trusticon">▱</span><strong>All Subjects<br>Covered</strong></div><div class="trustitem"><span class="trusticon">✧</span><strong>School Book<br>Enquiries</strong></div><div class="trustitem"><span class="trusticon">☏</span><strong>Dedicated<br>Support</strong></div></div></div>
-<section id="classes"><div class="container center"><div class="kicker">Explore our catalogue</div><h2 class="heading">Books for Every Learner</h2><p class="subheading">From foundational learning to advanced concepts — explore by class.</p><div class="levels"><a class="level" href="#books" data-filter="Nursery"><span><strong>Nursery – KG</strong><small>Early learning</small></span><span class="arrow">→</span></a><a class="level" href="#books" data-filter="Class 1"><span><strong>Classes 1 – 5</strong><small>Primary school</small></span><span class="arrow">→</span></a><a class="level" href="#books" data-filter="Class 6"><span><strong>Classes 6 – 8</strong><small>Middle school</small></span><span class="arrow">→</span></a><a class="level" href="#books" data-filter="Class 9"><span><strong>Classes 9 – 10</strong><small>Secondary school</small></span><span class="arrow">→</span></a><a class="level" href="#books" data-filter="Class 11"><span><strong>Classes 11 – 12</strong><small>Senior secondary</small></span><span class="arrow">→</span></a></div></div></section>
-<section class="subjectsection" id="subjects"><div class="container center"><div class="kicker">Find your subject</div><h2 class="heading">Learning across every discipline</h2><p class="subheading">Browse educational resources by subject and learning area.</p><div class="subjectgrid"><a class="subject" href="#books" data-filter="English"><div class="subjecticon">Aa</div><h3>English & Languages</h3><p>Readers, grammar and language practice.</p></a><a class="subject" href="#books" data-filter="Mathematics"><div class="subjecticon">∑</div><h3>Mathematics</h3><p>Concepts, exercises and problem solving.</p></a><a class="subject" href="#books" data-filter="Science"><div class="subjecticon">⚛</div><h3>Science</h3><p>Explore scientific concepts and discovery.</p></a><a class="subject" href="#books" data-filter="Computer"><div class="subjecticon">⌘</div><h3>Computer Studies</h3><p>Digital literacy and computer learning.</p></a><a class="subject" href="#books" data-filter="GK"><div class="subjecticon">◎</div><h3>General Knowledge</h3><p>Knowledge building and awareness.</p></a><a class="subject" href="#books" data-filter="Hindi"><div class="subjecticon">अ</div><h3>Hindi</h3><p>Readers and language resources.</p></a><a class="subject" href="#books" data-filter="Social Studies"><div class="subjecticon">⌖</div><h3>Social Studies</h3><p>History, geography and civics.</p></a><a class="subject" href="#books" data-filter="Workbook"><div class="subjecticon">✎</div><h3>Workbooks & Practice</h3><p>Activities, revision and skill practice.</p></a></div></div></section>
-<section id="books"><div class="container center"><div class="kicker">SS Publication collection</div><h2 class="heading">Discover the right book</h2><p class="subheading" id="catalogueText">Search the catalogue or browse sample book categories below.</p><form class="searchbox" id="searchForm"><input id="searchInput" placeholder="Search book title, class or subject…" aria-label="Search catalogue"><button class="pill">Search →</button></form><div class="catalogue" id="catalogue"><article class="bookcard" data-title="English Reader Primary English Class 1"><div class="cover">EDU<br>PRINT</div><div><h3>English Reader</h3><p>Primary · English · Sample</p><a href="#contact" data-book="English Reader">Book enquiry →</a></div></article><article class="bookcard" data-title="Mathematics Practice Primary Maths Class 2"><div class="cover">EDU<br>PRINT</div><div><h3>Mathematics Practice</h3><p>Primary · Mathematics · Sample</p><a href="#contact" data-book="Mathematics Practice">Book enquiry →</a></div></article><article class="bookcard" data-title="Science Explorer Middle Science Class 6"><div class="cover">EDU<br>PRINT</div><div><h3>Science Explorer</h3><p>Middle School · Science · Sample</p><a href="#contact" data-book="Science Explorer">Book enquiry →</a></div></article><article class="bookcard" data-title="Computer Studies Computer Class 3"><div class="cover">EDU<br>PRINT</div><div><h3>Computer Studies</h3><p>Primary & Middle · Sample</p><a href="#contact" data-book="Computer Studies">Book enquiry →</a></div></article><article class="bookcard" data-title="Grammar Composition English Class 4"><div class="cover">EDU<br>PRINT</div><div><h3>Grammar & Composition</h3><p>Primary · English · Sample</p><a href="#contact" data-book="Grammar & Composition">Book enquiry →</a></div></article><article class="bookcard" data-title="General Knowledge GK Class 5"><div class="cover">EDU<br>PRINT</div><div><h3>General Knowledge</h3><p>School Series · Sample</p><a href="#contact" data-book="General Knowledge">Book enquiry →</a></div></article></div><p class="subheading" style="font-size:12px;margin-top:22px">Sample catalogue cards only. Actual SS Publication titles, covers and class details will be added from the verified book list.</p></div></section>
-<section id="about"><div class="container aboutgrid"><div><div class="kicker">About this catalogue</div><h2>Helping schools find the books they need.</h2><p>This website presents a catalogue of SS Publication educational publications and supports book availability enquiries. SS International (Shree Shyam International) operates the enquiry and supply service.</p><p>SS Publication is presented as a publication/catalogue name. This site does not claim ownership of the SS Publication brand or exclusive publishing rights.</p></div><div class="enquiry" id="contact"><h3>School & institutional enquiries</h3><p>Looking for class-wise titles, book lists or availability for your school? Contact SS International with your requirements.</p><a class="pill" href="mailto:">Make an enquiry ↗</a><p style="font-size:12px">Business phone, WhatsApp and email details can be added here.</p></div></div></section></main><footer><div class="container foot"><div><strong>SS PUBLICATION</strong><br><small>Educational Book Catalogue</small></div><small>Catalogue and supply enquiries operated by SS International<br>Shree Shyam International</small><a href="#books">Explore books ↑</a></div></footer>
-<script>const form=document.getElementById('searchForm'),input=document.getElementById('searchInput'),cards=[...document.querySelectorAll('#catalogue .bookcard')],txt=document.getElementById('catalogueText');function filter(q){q=q.toLowerCase().trim();let n=0;cards.forEach(c=>{let ok=!q||c.dataset.title.toLowerCase().includes(q);c.style.display=ok?'flex':'none';if(ok)n++});txt.textContent=q?n+' sample catalogue item(s) match “'+q+'”. Verified catalogue titles will replace these samples.':'Search the catalogue or browse sample book categories below.';document.getElementById('books').scrollIntoView({behavior:'smooth'})}form.addEventListener('submit',e=>{e.preventDefault();filter(input.value)});document.querySelectorAll('[data-filter]').forEach(a=>a.addEventListener('click',()=>{input.value=a.dataset.filter;filter(a.dataset.filter)}));document.querySelectorAll('[data-book]').forEach(a=>a.addEventListener('click',()=>{input.value=a.dataset.book}));</script></body></html>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!isOpen));
+      menuToggle.setAttribute('aria-label', isOpen ? 'Open navigation' : 'Close navigation');
+      navLinks.classList.toggle('is-open', !isOpen);
+    });
+    navLinks.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+      navLinks.classList.remove('is-open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Open navigation');
+    }));
+  </script>
+</body>
+</html>
