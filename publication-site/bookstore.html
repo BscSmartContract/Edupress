@@ -232,7 +232,38 @@ img,svg{max-width:100%}
     </div>
     <div class="footer-bottom"><span>© SS · LEARN · PRACTICE · EXCEL</span><span>MADE FOR THE NEXT GENERATION <b>✦</b></span></div>
   </div>
-</footer><script>const m=document.querySelector('.menu'),l=document.querySelector('.links');m.addEventListener('click',()=>{let o=m.getAttribute('aria-expanded')!=='true';m.setAttribute('aria-expanded',o);m.textContent=o?'×':'☰';l.classList.toggle('open',o)});</script></body></html>
+</footer><script>const m=document.querySelector('.menu'),l=document.querySelector('.links');m.addEventListener('click',()=>{let o=m.getAttribute('aria-expanded')!=='true';m.setAttribute('aria-expanded',o);m.textContent=o?'×':'☰';l.classList.toggle('open',o)});</script><script>
+(async()=>{
+ const grid=document.getElementById('catalogue'),count=document.getElementById('resultCount'),input=document.getElementById('searchInput');
+ if(!grid)return;
+ try{
+  const books=await fetch('catalog-books.json').then(r=>r.json());
+  const render=()=>{
+   const q=(input.value||'').trim().toLowerCase();
+   const filtered=books.filter(b=>[b.title,b.subject,b.class,b.isbn,b.type].join(' ').toLowerCase().includes(q));
+   count.textContent=filtered.length+' titles · catalog data sourced from ParasharGroup.in';
+   grid.innerHTML=filtered.map((b,i)=>`<article class="book-card real-book" data-title="${[b.title,b.subject,b.class,b.isbn].join(' ').replace(/"/g,'&quot;')}">
+    <a class="real-cover" href="${b.cover}" target="_blank" rel="noopener" aria-label="View cover of ${b.title}"><img src="${b.cover}" alt="${b.title} book cover" loading="${i<12?'eager':'lazy'}" onerror="this.onerror=null;this.src='logo.svg';this.closest('.real-cover').classList.add('cover-fallback')"></a>
+    <div class="book-info"><span class="sample">${b.type||'Book'} · ${b.subject}</span><h3>${b.title}</h3><p>${b.class}${b.isbn?' · ISBN '+b.isbn:''}</p><strong class="real-price">₹${Number(b.price).toLocaleString('en-IN')}</strong><button class="add-book" type="button">Add to enquiry list</button></div></article>`).join('');
+   if(!filtered.length)grid.innerHTML='<div class="empty" style="display:block">No titles match. Try another search.</div>';
+  };
+  input.addEventListener('input',render);render();
+  document.querySelector('#searchForm').addEventListener('submit',e=>{e.preventDefault();render()});
+ }catch(e){count.textContent='Catalog could not load';console.error(e)}
+})();
+</script>
+<style>
+.real-book{align-items:stretch;min-height:180px;padding:14px}
+.real-cover{width:112px;flex:0 0 112px;display:flex;align-items:center;justify-content:center;background:#eef4e8;border-radius:12px;overflow:hidden}
+.real-cover img{display:block;width:100%;height:156px;object-fit:contain;background:#f3f5ef}
+.real-cover.cover-fallback img{padding:20px}
+.real-book .book-info{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.real-book .book-info h3{margin:0;font-size:clamp(15px,1.1vw,19px)}
+.real-book .book-info p{margin:0;line-height:1.5}
+.real-price{font-size:14px;color:#123f32;margin:2px 0}
+.real-book .add-book{margin-top:auto}
+@media(max-width:650px){.real-cover{width:94px;flex-basis:94px}.real-cover img{height:136px}.real-book{min-height:155px}}
+</style></body></html>
 <style>
 /* SS Eduverse wordmark */
 .brand{gap:9px;text-decoration:none;white-space:nowrap}.brand-word{display:inline-flex;align-items:baseline;font-size:22px;line-height:1;font-weight:900;letter-spacing:-1.15px;color:#fff}.brand-word span{color:#fff}.brand-word b{color:#9DB6FF;font-weight:900}@media(max-width:650px){.brand-word{font-size:20px;letter-spacing:-1px}}
